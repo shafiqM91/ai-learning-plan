@@ -33,6 +33,17 @@ The start prompt interviews you about your job, your sector, your past work, you
 | 19 | [Run a real pilot](weeks/week-19.md) | A two-week test with a before and after |
 | 20 | [Tell the story](weeks/week-20.md) | A case study and your plan for what comes next |
 
+## How you learn
+
+Take a small job through four levels. [Try it with the practice report](practice/README.md).
+
+| Level | What you do |
+|---|---|
+| 1. By hand | Do it once, so you know what a right answer looks like |
+| 2. With AI | AI does the same job. You mark its work |
+| 3. Connected | AI works inside your real tool, with limits you set |
+| 4. Automatic | It starts by itself, stops when something is wrong, and waits for your approval |
+
 ## How to start
 
 **New to this? Follow [START-HERE.md](START-HERE.md).** It shows every click.
@@ -55,6 +66,7 @@ Claude Code needs a paid Claude plan. The free Claude chat works too, but you ke
 | [SETUP.md](SETUP.md) | What to connect, when, and how to do it safely |
 | [PROMPTING.md](PROMPTING.md) | How to ask for what you want, including video |
 | [PROJECTS.md](PROJECTS.md) | Project ideas by type, sector and real-world problem |
+| [practice](practice/README.md) | One report built four ways, with every click shown |
 | [CERTIFICATES.md](CERTIFICATES.md) | Which courses give certificates, and which to choose |
 | weeks | A guide for each week |
 | progress | Your tracker |

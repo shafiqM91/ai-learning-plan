@@ -20,11 +20,12 @@ One is enough. Do it inside your weekly hours, and keep the project first.
 
 ## Do
 
-1. Choose a task that starts the same way each time, such as a new form or a due date.
-2. Draw it: when this happens, do that, then ask me.
-3. Build it with test data only.
-4. Make it draft, never send.
-5. Run it ten times and count the drafts you would send unchanged.
+1. See a small one work first: level 4 of the [practice report](../practice/README.md) is free and takes about an hour.
+2. Choose a task that starts the same way each time, such as a new form or a due date.
+3. Draw it: when this happens, do that, then ask me.
+4. Build it with test data only.
+5. Make it draft, never send.
+6. Run it ten times and count the drafts you would send unchanged.
 
 ## Prompt to adapt
 

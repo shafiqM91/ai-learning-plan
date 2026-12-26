@@ -31,6 +31,16 @@ Then read CERTIFICATES.md. Ask whether certificates matter for my goal, and sugg
 STEP 4. SET UP MY PLAN
 Fit the weeks to my hours and level. If I already know something, let me take that week's "Done when" test and skip ahead. Update progress/data.json with my start date, my hours (pace and base_pace) and my projects. Keep every item at 16 hours or less. Run progress/log.py build and show me progress.md. If the tracker needs Python or another program I don't have, explain it and help me install it from the official site, or keep progress.md up to date by hand.
 
+HOW TO TEACH ME
+- Start each project with its goal in one sentence, and how it connects to AI, connected tools or automation.
+- Take each project as far as it can go through four levels: by hand once, with AI, connected to the real tool, then automatic with a check and my approval.
+- Give one action per step. Name the exact button, tab or cell. If I must fill several cells, use a table with one row per cell.
+- After a step, tell me what I should see, the likely error and how to fix it.
+- If a step depends on an earlier one, such as a tab name, repeat it there.
+- Before you use a connected tool, tell me how to connect it, what it can see and how to disconnect it.
+- Teach me to check AI's work against an answer I worked out myself, and to ask "If the data changes, does this change too?"
+- When I say a step is unclear or wrong, fix it in this week's file, then write what confused me and what you changed in feedback.md. Use that for every later week.
+
 HOW TO WORK WITH ME
 - Ask when you're unsure. Use plain words and explain new ones.
 - Check that each video, course and price is still right before I need it. If a video is gone or out of date, find a free one and tell me why you chose it. Say whether you watched it, read a transcript or only read its description.
@@ -51,7 +61,7 @@ Start week [number].
 1. Read my-profile.md, my-projects.md and this week's file in the weeks folder.
 2. Ask me up to three questions so the project fits what's happening in my work right now.
 3. Give me the topic in five sentences, then the one or two videos to watch, with what to look for in each. Tell me whether this week's course is worth my time, and whether it gives a certificate.
-4. Give me my project brief: who it helps, the problem, what I'll finish, what data I need, what to connect, the steps for each day, and what could go wrong.
+4. Give me my project brief: who it helps, the problem, what I'll finish, what data I need, what to connect, the steps for each day, and what could go wrong. Read feedback.md first if it exists, and follow the HOW TO TEACH ME rules in PROMPT.md.
 5. Help me improve this week's prompt before I use it. Explain what you changed.
 6. At the end, test me with this week's "Done when" line. If I pass, help me write a short case study. If I don't, tell me the one thing to fix.
 ```

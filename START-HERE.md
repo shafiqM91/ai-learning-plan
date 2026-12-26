@@ -51,6 +51,11 @@ The free chat can't save to your computer, so write down your hours and where yo
 | It asks permission to do something | Read it. If you don't understand, type "Explain this in simple words first" |
 | You reached your usage limit | Watch the videos or do the hands-on steps, then come back |
 | The chat is long and slow | Start a new one in the same folder and type "Read progress.md. What's next?" |
+| A step is unclear or wrong | Type "This step is unclear", say what confused you, then "fix it in this week's file and note it in feedback.md" |
 | You missed a week | Nothing is lost. Type "I'm back. Make my plan realistic again" |
+
+## Help improve the plan
+
+If a step confused you, it will confuse others. You can [tell me on GitHub](https://github.com/shafiqM91/ai-learning-plan/issues). Say the week, the step and what you expected. Leave out private details, because anyone can read it. Replies are slow.
 
 [See the 20 weeks](README.md)

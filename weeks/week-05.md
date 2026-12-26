@@ -20,11 +20,12 @@ One is enough. Do it inside your weekly hours, and keep the project first.
 
 ## Do
 
-1. Choose real data with names removed, or ask Claude to invent a sample.
-2. Ask for a summary, then recalculate two numbers by hand.
-3. Add checks for duplicates, missing values, impossible dates and totals that don't match.
-4. Break it on purpose: add five bad rows.
-5. Keep fixing until it catches all five.
+1. New to spreadsheets? Do levels 1 and 2 of the [practice report](../practice/README.md) first. It shows every cell and click.
+2. Choose real data with names removed, or ask Claude to invent a sample.
+3. Ask for a summary, then recalculate two numbers by hand.
+4. Add checks for duplicates, missing values, impossible dates and totals that don't match.
+5. Break it on purpose: add five bad rows.
+6. Keep fixing until it catches all five.
 
 ## Prompt to adapt
 
