@@ -16,7 +16,7 @@
 | [AI for Business Professionals](https://www.life-global.org/course/423-ai-for-business-professionals), HP LIFE | Not listed | **Free certificate** |
 | [IBM AI Transformation and Consulting](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), IBM on Coursera. The strongest match for consulting, but it needs several extra weeks. Free to start, then paid monthly. Financial aid is available | 50 to 60 h | **Paid certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -48,6 +48,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 At least two of your ten ideas are marked 'don't use AI', with a reason.
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 

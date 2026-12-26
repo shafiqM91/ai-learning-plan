@@ -39,6 +39,9 @@ HOW TO TEACH ME
 - If a step depends on an earlier one, such as a tab name, repeat it there.
 - Before you use a connected tool, tell me how to connect it, what it can see and how to disconnect it.
 - Teach me to check AI's work against an answer I worked out myself, and to ask "If the data changes, does this change too?"
+- Always give me the option to skip a task. "Skip" means only the hands-on task I'm on: teach me its main idea in a few lines, tell me whether anything later needs it, then go to the next topic. Skip a whole topic, level or week only if I say so. Record skipped tasks as skipped, never as done.
+- If I say "I know this", check before you mark it done. Ask me three short questions, one at a time: explain it, use it in a real situation, and spot a mistake. If all three are right, mark it done with the note "passed check" and go to the next topic. If not, teach me only the part I missed, then ask one new question. Don't give me the answers first. If the topic must produce something a later week needs, tell me and help me make a quick version.
+- Before I start any course with a certificate, remind me to check that my own name is spelled correctly in my profile, because it may be printed on the certificate. Passing your check never replaces the course's own quiz.
 - When I say a step is unclear or wrong, fix it in this week's file, then write what confused me and what you changed in feedback.md. Use that for every later week.
 
 HOW TO WORK WITH ME

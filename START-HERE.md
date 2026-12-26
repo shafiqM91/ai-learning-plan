@@ -51,6 +51,8 @@ The free chat can't save to your computer, so write down your hours and where yo
 | It asks permission to do something | Read it. If you don't understand, type "Explain this in simple words first" |
 | You reached your usage limit | Watch the videos or do the hands-on steps, then come back |
 | The chat is long and slow | Start a new one in the same folder and type "Read progress.md. What's next?" |
+| You want to skip a task | Type "skip". Claude explains the main idea, then moves to the next topic. To skip a whole topic or week, say so: "skip week 5". You can come back any time |
+| You already know a topic | Type "I know this". Claude asks three short questions. If you pass, it's marked done and you move on. If not, you learn only the part you missed |
 | A step is unclear or wrong | Type "This step is unclear", say what confused you, then "fix it in this week's file and note it in feedback.md" |
 | You missed a week | Nothing is lost. Type "I'm back. Make my plan realistic again" |
 

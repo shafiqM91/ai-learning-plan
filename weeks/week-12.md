@@ -16,7 +16,7 @@
 | [N8N101: Your First Workflows](https://learn.n8n.io/), n8n Academy. Certificate and badge | Not listed | **Free certificate** |
 | [Automate: Put repetitive work on autopilot](https://learn.zapier.com/03-automate-put-repetitive-work-on-autopilot), Zapier Academy. Choose this if you use Zapier | 40 min | **Free certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -49,6 +49,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Eight of ten drafts needed no change.
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 

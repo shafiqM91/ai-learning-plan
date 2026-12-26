@@ -15,7 +15,7 @@
 |---|---|---|
 | [Data Storytelling Basics](https://www.life-global.org/course/456-data-storytelling-basics), HP LIFE | Not listed | **Free certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -47,6 +47,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Someone made a decision from it in under a minute.
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 

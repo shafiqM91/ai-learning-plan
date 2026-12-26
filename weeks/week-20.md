@@ -15,7 +15,7 @@
 |---|---|---|
 | [Professional Networking for Career Growth](https://www.life-global.org/course/427-professional-networking-for-career-growth), HP LIFE | Not listed | **Free certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -47,6 +47,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 A stranger understands what changed because of your work.
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 

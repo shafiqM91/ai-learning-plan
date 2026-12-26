@@ -16,7 +16,7 @@
 | [Critical Thinking in the AI Era](https://www.life-global.org/course/439-critical-thinking-in-the-ai-era), HP LIFE | Not listed | **Free certificate** |
 | [SQLBolt](https://sqlbolt.com/), SQLBolt. Extra, if you want to ask questions of a database | Not listed | **No certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -49,6 +49,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 It catches all five bad rows.
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 

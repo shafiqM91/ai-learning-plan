@@ -11,11 +11,15 @@
 | 3. Connected | Claude works inside your real sheet | Connections and permissions |
 | 4. Automatic | Paste new data and the report builds itself | Trigger, steps, check, output |
 
+**You can skip any task.** Read the level so you know the idea, then go on. Already know it? Type "I know this" and Claude will ask three questions before marking it done.
+
 **The files:** [practice-match.csv](practice-match.csv), [broken-match.csv](broken-match.csv) and [match-report.gs](match-report.gs). They're in the practice folder of the kit you downloaded.
 
 **What xG means:** the expected chance of a shot becoming a goal. 0.44 means 44 in 100 shots like it would go in.
 
 ## Level 1: by hand (30 minutes)
+
+*Skip it if you already use COUNTIF and SUMIF. Do steps 1 to 3 anyway, because levels 2 and 3 need the `shots` tab, and use the answer sheet in step 8. Level 3 also checks against the `summary` tab, so leave that line out of its prompt.*
 
 1. Go to [sheets.new](https://sheets.new). Click the title at the top left and type `Match practice`.
 2. Click **File > Import > Upload**. Choose `practice-match.csv`, then **Replace current sheet**, then **Import data**.
@@ -50,6 +54,8 @@
 
 ## Level 2: with AI (30 minutes)
 
+*Skip it if you have used AI in a spreadsheet. Nothing later needs it, but do try step 5 once.*
+
 Use Gemini inside Google Sheets, or Claude with the file attached. Free Gemini accounts get only a few requests a month.
 
 1. **Gemini:** click **Gemini** in the top menu, then the option that starts with "Ask Gemini". **Claude:** in your sheet click File > Download > Microsoft Excel (.xlsx), then attach that file to a chat with **+**.
@@ -65,6 +71,8 @@ Use Gemini inside Google Sheets, or Claude with the file attached. Free Gemini a
 **Remember this question for every AI result: if the data changes, does this change too?**
 
 ## Level 3: connected (45 minutes)
+
+*Skip it if you don't want to connect your account. Level 4 works without it.*
 
 1. Connect Google Sheets to Claude. Every click is in [SETUP.md](../SETUP.md#example-google-sheets).
 2. Paste this into Claude, with your sheet's link and your own title:
@@ -83,6 +91,8 @@ Use Gemini inside Google Sheets, or Claude with the file attached. Free Gemini a
 Those six lines work for any connected tool.
 
 ## Level 4: automatic (60 minutes)
+
+*Skip it if you only want to use AI, not automate. You can start here with a blank sheet. The plan returns to automation in week 12.*
 
 | Part | In this report |
 |---|---|

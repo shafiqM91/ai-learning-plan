@@ -15,7 +15,7 @@
 |---|---|---|
 | [Agile Project Management](https://www.life-global.org/course/380-agile-project-management), HP LIFE | Not listed | **Free certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -48,6 +48,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 You have a before, an after, and an honest answer to 'did it help?'
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 

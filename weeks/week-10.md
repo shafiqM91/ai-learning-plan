@@ -16,7 +16,7 @@
 |---|---|---|
 | [Social Media Marketing](https://academy.hubspot.com/courses/social-media), HubSpot Academy | 5 h 20 min | **Free certificate** |
 
-One is enough. Do it inside your weekly hours, and keep the project first.
+One is enough. Do it inside your weekly hours, and keep the project first. Before you start, check that your own name is spelled correctly in your profile, because it may be printed on the certificate.
 
 ## Do
 
@@ -49,6 +49,8 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 You can say which opening held people longest, with the number.
+
+**Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---
 
