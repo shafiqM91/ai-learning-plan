@@ -1,0 +1,54 @@
+# Week 12: Your first automation
+
+**You finish with:** An automation that drafts, then waits for your yes.
+
+**Connect:** n8n or Zapier, plus one inbox or sheet. A test account is best.
+
+## Watch
+
+- [n8n Quick Start: Build Your First Workflow](https://www.youtube.com/watch?v=4cQWJViybAQ), n8n (15 min).
+- [Zapier AI Tutorial for Beginners](https://www.youtube.com/watch?v=JtdUgJGI_Oo), Kevin Stratvert (20 min).
+
+## Take a course
+
+| Course | Time | What you get |
+|---|---|---|
+| [N8N101: Your First Workflows](https://learn.n8n.io/), n8n Academy. Certificate and badge | Not listed | **Free certificate** |
+| [Automate: Put repetitive work on autopilot](https://learn.zapier.com/03-automate-put-repetitive-work-on-autopilot), Zapier Academy. Choose this if you use Zapier | 40 min | **Free certificate** |
+
+One is enough. Do it inside your weekly hours, and keep the project first.
+
+## Do
+
+1. Choose a task that starts the same way each time, such as a new form or a due date.
+2. Draw it: when this happens, do that, then ask me.
+3. Build it with test data only.
+4. Make it draft, never send.
+5. Run it ten times and count the drafts you would send unchanged.
+
+## Prompt to adapt
+
+```text
+Help me build an automation in [n8n or Zapier]. When [trigger], prepare [draft] using [data], then wait for my approval. It must never send by itself. Give me the steps one at a time, and tell me what I should see after each step before we continue.
+```
+
+Replace everything in [brackets]. [How to improve a prompt](../PROMPTING.md).
+
+## Make it yours
+
+| If you work in | Try |
+|---|---|
+| Sales | Draft follow-up emails |
+| Finance | Draft payment reminders |
+| Recruitment | Draft replies to applicants |
+| Farming | Draft price messages to buyers |
+
+More ideas: [PROJECTS.md](../PROJECTS.md).
+
+## Done when
+
+Eight of ten drafts needed no change.
+
+---
+
+[Previous](week-11.md) · [All weeks](../README.md) · [Next](week-13.md)

@@ -1,0 +1,128 @@
+{
+ "start": "2027-01-04",
+ "base_pace": 15,
+ "pace": 15,
+ "items": [
+  {
+   "id": "W01",
+   "name": "Week 1: AI basics and your work map",
+   "hours": 15,
+   "week": 1
+  },
+  {
+   "id": "W02",
+   "name": "Week 2: Ask clearly and connect your tools",
+   "hours": 15,
+   "week": 2
+  },
+  {
+   "id": "W03",
+   "name": "Week 3: Audit your own job for AI",
+   "hours": 15,
+   "week": 3
+  },
+  {
+   "id": "W04",
+   "name": "Week 4: Make the business case",
+   "hours": 15,
+   "week": 4
+  },
+  {
+   "id": "W05",
+   "name": "Week 5: A spreadsheet that checks itself",
+   "hours": 15,
+   "week": 5
+  },
+  {
+   "id": "W06",
+   "name": "Week 6: A dashboard that answers one question",
+   "hours": 15,
+   "week": 6
+  },
+  {
+   "id": "W07",
+   "name": "Week 7: Design and a web page",
+   "hours": 15,
+   "week": 7
+  },
+  {
+   "id": "W08",
+   "name": "Week 8: A small web app",
+   "hours": 15,
+   "week": 8
+  },
+  {
+   "id": "W09",
+   "name": "Week 9: Edit a video with Claude",
+   "hours": 15,
+   "week": 9
+  },
+  {
+   "id": "W10",
+   "name": "Week 10: Post reels and learn from the numbers",
+   "hours": 15,
+   "week": 10
+  },
+  {
+   "id": "W11",
+   "name": "Week 11: Animate a software walkthrough",
+   "hours": 15,
+   "week": 11
+  },
+  {
+   "id": "W12",
+   "name": "Week 12: Your first automation",
+   "hours": 15,
+   "week": 12
+  },
+  {
+   "id": "W13",
+   "name": "Week 13: Break it, then fix it",
+   "hours": 15,
+   "week": 13
+  },
+  {
+   "id": "W14",
+   "name": "Week 14: Turn your best work into a skill",
+   "hours": 15,
+   "week": 14
+  },
+  {
+   "id": "W15",
+   "name": "Week 15: Your first agent",
+   "hours": 15,
+   "week": 15
+  },
+  {
+   "id": "W16",
+   "name": "Week 16: Test it with 40 questions",
+   "hours": 15,
+   "week": 16
+  },
+  {
+   "id": "W17",
+   "name": "Week 17: Keep it safe and legal",
+   "hours": 15,
+   "week": 17
+  },
+  {
+   "id": "W18",
+   "name": "Week 18: Help people actually use it",
+   "hours": 15,
+   "week": 18
+  },
+  {
+   "id": "W19",
+   "name": "Week 19: Run a real pilot",
+   "hours": 15,
+   "week": 19
+  },
+  {
+   "id": "W20",
+   "name": "Week 20: Tell the story",
+   "hours": 15,
+   "week": 20
+  }
+ ],
+ "log": []
+}
