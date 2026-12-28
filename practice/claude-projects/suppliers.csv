@@ -1,0 +1,11 @@
+supplier_id,name,area,crop,farm_size_ha,latitude,longitude,harvest_date,phone_ok
+S01,Farm One,North,Coffee,1.2,1.3733,32.2903,2026-10-04,yes
+S02,Farm Two,North,Coffee,0.8,1.4012,32.3110,2026-10-09,yes
+S03,Farm Three,East,Coffee,2.5,0.4478,33.2026,2026-10-12,yes
+S04,Farm Four,East,Coffee,1.1,,33.2150,2026-10-15,yes
+S05,Farm Five,West,Coffee,0.9,0.6710,30.2750,2026-13-02,yes
+S06,Farm Six,West,Coffee,-1.5,0.6602,30.2811,2026-10-20,no
+S07,Farm Two,North,Coffee,0.8,1.4012,32.3110,2026-10-09,yes
+S08,Farm Eight,East,Coffee,1.7,33.1999,0.4551,2026-10-22,yes
+S09,Farm Nine,West,Coffee,3.0,0.6555,30.2904,2026-10-25,yes
+S10,Farm Ten,North,Coffee,140,1.3890,32.3005,2026-10-28,yes

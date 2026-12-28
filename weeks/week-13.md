@@ -7,7 +7,7 @@
 ## Watch
 
 - [Beginner's Guide to Error Handling in n8n](https://www.youtube.com/watch?v=x6dJiPn4UsM), Michele Torti (14 min).
-- [One n8n Workflow for Error Handling](https://www.youtube.com/watch?v=bTF3tACqPRU), Nate Herk (10 min).
+- [One n8n Workflow for Error Handling](https://www.youtube.com/watch?v=bTF3tACqPRU), Nate Herk (10 min, 2025, 55,000 views).
 
 ## Take a course
 
@@ -48,6 +48,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 All five bad inputs were caught, and you were told each time.
+
+## Finished early? The harder version
+
+Add a daily report of what ran, what failed and what it cost.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

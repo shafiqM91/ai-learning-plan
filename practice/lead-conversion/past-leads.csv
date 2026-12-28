@@ -1,0 +1,601 @@
+lead_id,month,source,reply_hours,asked_price,site_visit,deal_value,contract_sent,won
+L0001,May,Website,35.7,no,yes,350,no,0
+L0002,Jun,Referral,59.1,no,no,1200,no,0
+L0003,Apr,Event,2.6,yes,yes,1200,yes,1
+L0004,Jan,Cold call,38.0,yes,no,2500,no,0
+L0005,Jan,Website,6.1,no,no,2500,no,0
+L0006,Mar,Referral,36.0,yes,yes,500,yes,1
+L0007,Apr,Referral,1.5,yes,no,350,yes,1
+L0008,Jan,Cold call,1.0,no,no,500,no,0
+L0009,Jan,Cold call,3.9,yes,no,200,no,0
+L0010,Jun,Cold call,21.6,no,no,350,no,0
+L0011,Feb,Referral,12.7,yes,no,500,no,0
+L0012,Apr,Cold call,17.0,no,no,1200,no,0
+L0013,May,Referral,11.5,yes,no,800,yes,1
+L0014,Feb,Website,0.9,yes,no,350,no,0
+L0015,Mar,Cold call,0.6,yes,no,350,no,0
+L0016,Mar,Cold call,51.0,no,no,2500,no,0
+L0017,May,Website,0.4,no,no,500,no,0
+L0018,Apr,Cold call,54.1,no,no,200,no,0
+L0019,Mar,Cold call,30.1,yes,yes,800,yes,1
+L0020,Mar,Cold call,54.0,no,no,1200,no,0
+L0021,Feb,Referral,11.8,no,no,2500,no,0
+L0022,Jun,Event,55.3,yes,yes,800,no,0
+L0023,Jan,Cold call,3.1,no,no,2500,no,0
+L0024,Apr,Referral,59.9,yes,yes,2500,yes,1
+L0025,Mar,Website,3.4,no,yes,1200,no,0
+L0026,Feb,Website,42.4,yes,yes,200,no,0
+L0027,Apr,Cold call,40.5,no,no,500,no,0
+L0028,May,Referral,0.3,yes,no,1200,yes,1
+L0029,Apr,Cold call,0.9,yes,no,350,no,0
+L0030,Feb,Event,42.7,no,no,200,no,0
+L0031,Mar,Cold call,3.3,yes,no,500,yes,1
+L0032,Feb,Cold call,27.8,no,no,200,no,0
+L0033,Jun,Website,0.4,yes,no,2500,no,0
+L0034,Feb,Website,3.6,yes,no,1200,no,0
+L0035,May,Website,49.7,yes,no,800,no,0
+L0036,May,Website,2.3,no,yes,200,no,0
+L0037,Apr,Website,8.6,no,no,350,no,0
+L0038,Feb,Website,66.6,yes,yes,2500,no,0
+L0039,Apr,Cold call,19.5,no,no,2500,no,0
+L0040,May,Event,52.8,no,no,1200,no,0
+L0041,Jun,Referral,47.5,yes,no,2500,no,0
+L0042,Feb,Cold call,3.6,yes,no,350,no,0
+L0043,Jan,Cold call,10.7,no,no,200,no,0
+L0044,Feb,Website,2.8,no,no,200,no,0
+L0045,Feb,Website,45.7,yes,yes,500,yes,1
+L0046,Mar,Cold call,8.3,yes,yes,800,no,0
+L0047,Feb,Website,1.7,yes,no,1200,no,0
+L0048,Feb,Referral,64.7,no,no,1200,no,0
+L0049,Mar,Event,1.6,no,no,1200,no,0
+L0050,Mar,Cold call,31.7,yes,no,2500,no,0
+L0051,Apr,Cold call,22.6,no,no,1200,no,0
+L0052,Apr,Cold call,55.8,yes,no,1200,no,0
+L0053,May,Referral,29.6,yes,no,1200,no,0
+L0054,Feb,Cold call,47.9,no,no,800,yes,1
+L0055,Mar,Website,0.9,yes,no,500,yes,1
+L0056,Jan,Event,67.2,no,yes,2500,yes,1
+L0057,Feb,Referral,65.0,yes,no,800,no,0
+L0058,Feb,Cold call,1.2,no,no,1200,no,0
+L0059,Apr,Cold call,0.5,no,yes,800,no,0
+L0060,Feb,Event,28.8,no,no,800,no,0
+L0061,Feb,Referral,57.4,yes,no,2500,no,0
+L0062,Mar,Website,38.2,no,no,500,yes,1
+L0063,Mar,Website,2.6,no,no,800,yes,1
+L0064,Feb,Website,1.1,no,no,800,no,0
+L0065,Feb,Website,29.2,no,no,800,no,0
+L0066,Mar,Event,26.1,yes,no,200,no,0
+L0067,Feb,Referral,49.1,yes,no,500,yes,1
+L0068,Apr,Event,65.6,no,no,1200,no,0
+L0069,Mar,Cold call,31.2,no,yes,2500,no,0
+L0070,Apr,Website,17.3,no,no,500,no,0
+L0071,May,Cold call,8.0,no,no,500,no,0
+L0072,Jun,Cold call,9.6,yes,no,800,no,0
+L0073,Apr,Website,56.1,yes,no,800,no,0
+L0074,Apr,Event,52.2,no,no,200,yes,0
+L0075,Feb,Cold call,39.7,yes,yes,2500,no,0
+L0076,Mar,Referral,50.5,yes,yes,2500,no,0
+L0077,Mar,Referral,2.7,no,yes,200,yes,1
+L0078,Feb,Website,44.0,no,yes,500,yes,1
+L0079,Jan,Event,41.5,no,no,800,no,0
+L0080,Jan,Cold call,18.9,no,no,2500,no,0
+L0081,Feb,Cold call,63.4,no,no,500,no,0
+L0082,Feb,Referral,13.0,no,yes,200,no,0
+L0083,Apr,Website,14.2,yes,no,200,yes,1
+L0084,Feb,Cold call,2.5,no,no,200,yes,1
+L0085,Jun,Event,14.8,yes,no,2500,no,0
+L0086,Jan,Referral,49.4,yes,no,800,no,0
+L0087,Feb,Cold call,2.1,no,no,500,no,0
+L0088,Jan,Event,55.0,no,yes,500,yes,1
+L0089,Jun,Website,36.0,no,yes,2500,yes,1
+L0090,Apr,Cold call,60.9,no,yes,800,no,1
+L0091,Mar,Cold call,1.6,no,no,800,no,0
+L0092,Mar,Event,3.0,no,no,500,yes,1
+L0093,Mar,Event,29.7,no,no,1200,no,0
+L0094,Feb,Website,2.6,no,no,1200,no,0
+L0095,Mar,Cold call,2.6,no,no,500,no,0
+L0096,Jun,Website,13.3,no,no,500,no,0
+L0097,May,Event,60.1,yes,no,200,no,0
+L0098,May,Website,67.2,yes,no,1200,no,0
+L0099,May,Event,3.1,yes,no,350,no,0
+L0100,Jan,Website,2.4,no,no,800,no,0
+L0101,Jun,Website,66.1,no,no,800,no,0
+L0102,Jan,Cold call,11.9,no,no,500,no,0
+L0103,Feb,Cold call,53.8,no,no,1200,no,0
+L0104,Jun,Cold call,3.9,no,no,2500,no,0
+L0105,Feb,Website,15.2,no,no,200,no,0
+L0106,May,Cold call,24.2,no,no,800,no,0
+L0107,Apr,Referral,19.8,no,no,350,no,0
+L0108,Jun,Website,51.1,no,no,1200,no,0
+L0109,Mar,Website,2.6,no,no,800,no,0
+L0110,Jun,Cold call,51.4,no,yes,350,no,0
+L0111,Feb,Website,38.1,yes,no,500,no,0
+L0112,May,Cold call,13.1,yes,no,200,no,0
+L0113,Mar,Referral,32.9,yes,yes,2500,no,0
+L0114,Apr,Event,1.0,no,no,200,yes,0
+L0115,Jun,Referral,28.5,yes,yes,2500,yes,1
+L0116,Mar,Cold call,3.1,yes,no,2500,no,0
+L0117,Jan,Cold call,19.1,no,yes,1200,no,0
+L0118,Jan,Website,45.4,yes,no,200,no,0
+L0119,Mar,Referral,43.4,yes,yes,1200,yes,1
+L0120,Jun,Cold call,37.9,no,yes,2500,no,0
+L0121,May,Cold call,8.3,no,no,350,no,0
+L0122,Apr,Referral,2.0,yes,no,800,yes,1
+L0123,Apr,Cold call,52.8,no,yes,800,yes,1
+L0124,Jun,Referral,68.4,yes,yes,500,no,1
+L0125,Jan,Event,3.7,yes,no,350,no,0
+L0126,Apr,Website,58.0,yes,yes,800,no,0
+L0127,May,Cold call,62.7,no,yes,200,no,0
+L0128,Mar,Website,42.6,no,yes,350,no,0
+L0129,Mar,Cold call,65.7,no,no,1200,no,0
+L0130,Apr,Event,1.4,yes,no,800,yes,1
+L0131,May,Event,21.8,yes,no,2500,no,0
+L0132,Jan,Website,0.8,yes,no,2500,yes,1
+L0133,Mar,Event,59.0,no,yes,2500,no,0
+L0134,Apr,Referral,29.5,yes,no,500,no,0
+L0135,Jan,Website,2.9,yes,yes,2500,yes,1
+L0136,Jan,Website,43.7,no,no,500,no,0
+L0137,Jan,Cold call,29.7,no,no,500,no,0
+L0138,Jan,Website,1.7,no,no,1200,no,0
+L0139,Apr,Cold call,7.3,no,no,800,no,0
+L0140,Feb,Cold call,58.7,no,no,500,no,0
+L0141,May,Website,4.2,no,yes,200,no,0
+L0142,Feb,Event,60.5,yes,yes,2500,yes,1
+L0143,Mar,Website,17.2,no,no,500,no,0
+L0144,Jan,Cold call,20.2,no,no,200,no,0
+L0145,Jan,Cold call,38.9,no,yes,500,no,0
+L0146,Feb,Website,30.7,no,no,1200,no,0
+L0147,May,Cold call,52.1,no,yes,2500,yes,1
+L0148,Apr,Website,36.1,no,no,500,no,0
+L0149,Mar,Event,1.8,yes,no,2500,no,0
+L0150,Jun,Event,65.5,no,yes,500,yes,1
+L0151,Feb,Website,13.7,yes,no,800,no,0
+L0152,May,Referral,67.5,yes,yes,350,no,0
+L0153,Mar,Website,1.8,yes,yes,2500,yes,1
+L0154,May,Referral,1.0,no,no,800,yes,1
+L0155,Apr,Event,46.0,yes,no,1200,no,0
+L0156,May,Cold call,3.0,no,no,500,yes,0
+L0157,Jun,Referral,64.3,yes,no,800,no,0
+L0158,May,Website,3.3,no,no,200,no,0
+L0159,Mar,Referral,53.3,no,no,500,no,0
+L0160,Mar,Website,25.9,yes,yes,2500,yes,1
+L0161,Mar,Website,1.6,yes,yes,1200,yes,1
+L0162,Feb,Cold call,3.1,no,yes,800,no,0
+L0163,May,Website,22.7,yes,no,200,no,0
+L0164,Apr,Referral,2.6,no,no,1200,no,0
+L0165,Feb,Cold call,54.3,no,no,800,no,0
+L0166,Mar,Event,6.3,yes,yes,350,yes,1
+L0167,Feb,Event,1.5,no,no,800,no,0
+L0168,Jan,Referral,1.0,no,no,350,no,0
+L0169,Jun,Cold call,21.1,yes,yes,350,no,0
+L0170,Jan,Referral,2.4,yes,no,350,yes,1
+L0171,Jun,Cold call,1.0,no,yes,1200,yes,1
+L0172,Jun,Website,48.2,no,no,800,no,0
+L0173,Feb,Website,51.6,no,yes,2500,yes,1
+L0174,Jun,Event,23.0,no,no,350,no,0
+L0175,Mar,Cold call,1.6,yes,yes,800,yes,1
+L0176,Mar,Referral,10.6,yes,no,200,yes,1
+L0177,Mar,Event,30.4,yes,yes,500,no,0
+L0178,Mar,Event,2.7,no,yes,800,no,0
+L0179,Mar,Website,61.8,yes,no,200,no,0
+L0180,May,Website,3.0,no,yes,500,yes,1
+L0181,Jun,Website,2.7,no,no,200,no,0
+L0182,Feb,Cold call,31.3,no,no,1200,no,0
+L0183,Jun,Website,15.4,no,no,800,no,0
+L0184,May,Cold call,35.9,no,no,1200,yes,1
+L0185,May,Event,24.6,no,yes,1200,no,0
+L0186,Apr,Website,20.8,yes,yes,350,no,0
+L0187,Jan,Cold call,14.6,no,no,800,no,0
+L0188,Jan,Cold call,11.5,no,yes,800,yes,0
+L0189,Jun,Website,3.9,yes,yes,800,yes,1
+L0190,Mar,Website,2.1,no,no,500,no,0
+L0191,Mar,Cold call,29.1,no,no,1200,no,0
+L0192,Feb,Referral,2.3,no,no,1200,yes,1
+L0193,May,Cold call,2.1,yes,no,2500,no,0
+L0194,Jan,Website,45.5,yes,yes,350,no,0
+L0195,Feb,Website,58.1,yes,yes,500,no,0
+L0196,Jan,Website,57.6,yes,no,1200,no,0
+L0197,Apr,Referral,46.0,no,no,500,yes,1
+L0198,Apr,Event,3.9,yes,no,200,no,0
+L0199,Mar,Website,53.5,no,no,2500,no,0
+L0200,Mar,Cold call,66.7,no,yes,800,no,0
+L0201,Apr,Website,17.7,no,no,200,no,0
+L0202,May,Event,3.5,yes,yes,2500,yes,1
+L0203,Apr,Website,28.4,yes,no,350,no,0
+L0204,May,Event,1.6,no,yes,200,yes,1
+L0205,May,Event,65.9,yes,yes,350,no,0
+L0206,Mar,Referral,42.7,yes,no,200,no,0
+L0207,Mar,Website,62.6,no,yes,2500,no,0
+L0208,Jan,Website,58.9,no,no,350,no,0
+L0209,May,Event,1.2,yes,yes,350,yes,1
+L0210,Jun,Cold call,62.1,yes,no,1200,no,0
+L0211,Mar,Cold call,7.8,no,no,2500,no,0
+L0212,Jun,Website,2.7,yes,no,200,no,0
+L0213,Jun,Website,0.3,no,no,2500,no,0
+L0214,Apr,Referral,70.8,no,no,1200,no,0
+L0215,Jun,Event,0.6,no,yes,800,yes,1
+L0216,May,Referral,65.1,yes,yes,350,yes,1
+L0217,Feb,Cold call,37.3,no,no,200,no,0
+L0218,Feb,Cold call,66.1,no,no,2500,yes,1
+L0219,Feb,Event,3.4,yes,yes,800,no,0
+L0220,Jun,Website,1.1,yes,no,500,no,0
+L0221,Feb,Website,1.2,yes,no,350,yes,1
+L0222,Mar,Event,43.1,no,yes,2500,no,0
+L0223,May,Cold call,2.8,no,no,350,no,0
+L0224,Feb,Website,66.0,no,no,800,no,0
+L0225,Feb,Cold call,2.4,yes,yes,350,no,0
+L0226,Jan,Referral,37.6,yes,no,350,yes,1
+L0227,Jan,Website,61.8,yes,no,350,yes,1
+L0228,May,Cold call,25.9,yes,no,500,no,0
+L0229,Mar,Cold call,19.2,no,no,2500,no,0
+L0230,Feb,Event,57.9,yes,no,800,yes,0
+L0231,Jan,Cold call,0.4,no,yes,200,no,0
+L0232,Mar,Website,38.0,yes,no,500,no,1
+L0233,Apr,Cold call,21.1,no,no,800,no,0
+L0234,Apr,Event,2.0,no,no,1200,no,0
+L0235,Mar,Event,56.1,yes,no,2500,no,0
+L0236,Jun,Referral,27.7,no,no,800,no,0
+L0237,Jan,Website,2.1,yes,no,500,no,0
+L0238,May,Event,7.5,no,no,200,no,0
+L0239,Feb,Website,68.3,yes,no,2500,no,0
+L0240,Feb,Website,3.4,no,no,200,no,0
+L0241,Jun,Cold call,1.4,no,no,800,no,0
+L0242,May,Cold call,2.7,no,yes,2500,no,0
+L0243,Jan,Cold call,48.2,no,yes,1200,no,0
+L0244,Feb,Website,19.4,yes,yes,350,yes,1
+L0245,Jan,Event,51.3,yes,no,500,yes,1
+L0246,Mar,Website,40.3,no,no,350,no,0
+L0247,May,Event,62.7,yes,no,500,no,0
+L0248,Feb,Website,8.9,yes,no,800,no,0
+L0249,Jun,Cold call,66.3,no,no,1200,no,0
+L0250,Feb,Cold call,71.8,yes,yes,1200,no,0
+L0251,Apr,Cold call,43.8,no,no,200,no,0
+L0252,Feb,Cold call,65.5,yes,yes,800,no,0
+L0253,Feb,Website,3.2,no,no,350,yes,1
+L0254,Jun,Referral,5.2,no,no,800,no,0
+L0255,Apr,Cold call,67.0,no,yes,2500,no,0
+L0256,Apr,Website,57.8,yes,yes,500,no,0
+L0257,Apr,Website,0.4,yes,no,2500,no,0
+L0258,May,Cold call,31.4,yes,yes,2500,yes,1
+L0259,Jun,Cold call,24.4,no,no,800,no,0
+L0260,Jun,Referral,21.7,yes,no,800,yes,1
+L0261,Mar,Referral,59.9,yes,no,1200,no,0
+L0262,Jun,Website,1.2,no,yes,1200,no,0
+L0263,Apr,Cold call,42.6,no,no,500,no,0
+L0264,Mar,Cold call,3.9,no,no,500,no,0
+L0265,Mar,Website,0.5,no,no,1200,no,0
+L0266,Feb,Event,0.4,no,no,350,no,0
+L0267,Mar,Referral,3.7,yes,no,500,yes,0
+L0268,May,Website,2.9,no,no,500,yes,1
+L0269,Apr,Event,19.2,yes,no,350,no,0
+L0270,Feb,Cold call,50.1,no,no,800,no,0
+L0271,Jan,Website,7.3,no,no,200,no,0
+L0272,Jun,Website,37.5,no,yes,1200,yes,1
+L0273,Feb,Referral,49.4,yes,no,500,yes,1
+L0274,Jan,Referral,24.5,yes,no,800,yes,1
+L0275,Apr,Event,63.9,no,no,500,no,0
+L0276,Jan,Website,2.0,yes,yes,1200,yes,1
+L0277,Apr,Website,66.8,no,no,1200,no,0
+L0278,May,Event,3.6,yes,yes,1200,no,0
+L0279,Jun,Website,3.5,no,yes,2500,no,0
+L0280,Apr,Cold call,64.9,no,no,2500,no,0
+L0281,Jan,Cold call,34.4,no,no,350,no,0
+L0282,Jun,Cold call,45.1,no,no,350,no,0
+L0283,Jun,Website,3.3,yes,no,200,no,0
+L0284,Jan,Cold call,47.9,no,no,2500,no,0
+L0285,Jan,Referral,30.1,yes,no,350,no,0
+L0286,Jun,Event,17.7,yes,yes,200,yes,1
+L0287,Jan,Cold call,30.1,no,yes,1200,no,0
+L0288,Feb,Website,45.5,yes,yes,350,no,0
+L0289,Jan,Website,2.1,yes,no,350,yes,1
+L0290,Jan,Website,46.2,yes,no,350,no,0
+L0291,May,Website,20.5,yes,yes,200,yes,1
+L0292,May,Event,16.3,yes,no,800,no,0
+L0293,Mar,Website,1.7,yes,yes,200,yes,1
+L0294,Mar,Website,61.9,no,yes,2500,no,0
+L0295,Feb,Referral,2.7,no,no,2500,no,0
+L0296,May,Website,3.5,no,no,1200,no,0
+L0297,Feb,Cold call,20.0,no,yes,2500,no,0
+L0298,Jan,Referral,26.0,yes,yes,500,yes,1
+L0299,Jan,Website,45.2,yes,no,2500,yes,0
+L0300,Feb,Referral,71.4,yes,no,2500,no,0
+L0301,Jun,Website,22.3,yes,no,1200,no,0
+L0302,May,Referral,17.9,no,no,2500,no,0
+L0303,Jun,Website,28.5,yes,yes,500,no,0
+L0304,Jan,Event,11.8,no,no,350,no,0
+L0305,Apr,Event,45.1,no,no,1200,no,0
+L0306,Jan,Event,7.8,yes,no,800,no,0
+L0307,Jan,Website,38.7,yes,no,2500,no,0
+L0308,Mar,Website,38.4,no,no,200,no,0
+L0309,Feb,Cold call,9.5,no,no,350,no,0
+L0310,Feb,Website,1.4,no,yes,350,yes,1
+L0311,Jan,Referral,3.5,yes,no,500,no,0
+L0312,Jan,Cold call,41.6,no,no,1200,no,0
+L0313,Feb,Referral,32.5,no,no,500,yes,1
+L0314,Mar,Referral,70.3,yes,no,350,no,0
+L0315,Jun,Referral,63.5,no,no,350,no,0
+L0316,Feb,Website,10.6,yes,no,350,no,0
+L0317,Apr,Cold call,51.8,no,no,800,no,0
+L0318,Jun,Website,3.9,no,no,2500,no,0
+L0319,Mar,Referral,50.4,yes,yes,1200,no,0
+L0320,Jan,Website,47.4,yes,yes,500,no,0
+L0321,Mar,Cold call,58.5,no,no,800,no,0
+L0322,Mar,Website,57.9,no,yes,200,no,0
+L0323,Jun,Website,13.2,no,no,200,no,0
+L0324,Jan,Referral,16.2,yes,no,800,no,0
+L0325,Jun,Event,2.1,no,no,1200,no,0
+L0326,Jan,Event,3.2,no,no,800,no,0
+L0327,May,Referral,46.8,yes,no,800,yes,0
+L0328,Feb,Referral,22.2,no,no,800,no,0
+L0329,Feb,Website,1.3,no,no,2500,no,0
+L0330,Jun,Website,0.9,no,no,200,no,0
+L0331,Jun,Website,1.9,yes,yes,2500,yes,1
+L0332,May,Event,69.3,no,no,2500,no,0
+L0333,Mar,Referral,0.5,no,no,200,no,0
+L0334,Jan,Referral,1.1,no,no,500,no,0
+L0335,Mar,Referral,3.1,yes,no,200,yes,1
+L0336,May,Website,36.1,no,yes,200,no,0
+L0337,Mar,Referral,4.0,yes,no,350,yes,1
+L0338,May,Referral,59.1,yes,yes,800,yes,1
+L0339,Mar,Referral,1.2,yes,no,800,yes,1
+L0340,Jan,Cold call,2.3,no,no,200,no,0
+L0341,May,Website,11.9,no,no,1200,yes,1
+L0342,Jun,Referral,60.7,yes,no,2500,no,0
+L0343,May,Referral,65.0,no,no,1200,no,0
+L0344,Apr,Event,7.5,yes,no,200,no,0
+L0345,Jan,Cold call,1.4,no,no,800,no,0
+L0346,May,Cold call,67.6,yes,no,800,no,0
+L0347,May,Cold call,22.7,no,yes,800,no,0
+L0348,May,Referral,54.1,yes,yes,2500,yes,1
+L0349,Jun,Website,4.0,no,no,350,no,0
+L0350,Apr,Referral,63.5,yes,no,350,no,0
+L0351,Mar,Cold call,22.5,no,no,350,no,0
+L0352,Jan,Referral,6.6,no,no,2500,no,0
+L0353,Apr,Cold call,30.8,no,no,2500,no,0
+L0354,Feb,Website,1.5,no,no,350,no,0
+L0355,Apr,Website,2.8,no,no,2500,no,0
+L0356,Mar,Event,49.6,no,no,2500,no,0
+L0357,Apr,Referral,2.8,no,no,800,no,0
+L0358,Apr,Cold call,15.6,no,yes,800,no,0
+L0359,Mar,Event,56.5,no,no,200,no,0
+L0360,May,Cold call,1.8,no,no,800,no,0
+L0361,Jun,Website,50.5,no,yes,500,yes,1
+L0362,Jun,Website,45.6,yes,no,1200,no,0
+L0363,Feb,Referral,1.4,no,no,1200,no,0
+L0364,Jan,Referral,35.6,no,yes,2500,no,0
+L0365,Feb,Event,24.6,yes,no,2500,no,0
+L0366,Feb,Cold call,10.2,no,no,2500,no,0
+L0367,Jan,Cold call,13.0,no,no,2500,yes,1
+L0368,Feb,Event,12.0,yes,no,800,no,0
+L0369,Jan,Website,62.7,yes,no,200,no,0
+L0370,Apr,Cold call,3.1,no,no,500,no,0
+L0371,Mar,Website,0.6,yes,no,500,no,0
+L0372,Mar,Cold call,6.1,no,no,2500,no,0
+L0373,Jan,Cold call,24.2,no,no,500,no,0
+L0374,Feb,Cold call,1.1,no,no,800,yes,1
+L0375,Jan,Website,19.4,yes,no,350,no,0
+L0376,Feb,Event,22.1,no,no,350,no,0
+L0377,Jun,Referral,71.2,no,no,800,yes,1
+L0378,Apr,Cold call,15.6,no,no,200,no,0
+L0379,May,Website,32.4,yes,yes,350,yes,1
+L0380,Feb,Event,39.5,no,no,800,no,0
+L0381,Mar,Cold call,3.3,no,no,800,no,0
+L0382,May,Cold call,24.0,no,no,1200,no,0
+L0383,Apr,Event,2.4,no,no,800,no,0
+L0384,Jan,Website,12.4,yes,yes,1200,no,0
+L0385,May,Referral,60.3,yes,no,1200,no,0
+L0386,Mar,Cold call,41.1,no,no,350,no,0
+L0387,Apr,Referral,2.4,yes,yes,350,yes,1
+L0388,Mar,Event,1.6,no,no,500,no,0
+L0389,Jun,Cold call,50.2,no,no,200,no,0
+L0390,Apr,Website,0.7,yes,yes,500,no,0
+L0391,May,Website,46.7,no,no,1200,no,0
+L0392,Feb,Website,20.9,yes,yes,500,no,0
+L0393,May,Referral,24.1,no,yes,350,yes,1
+L0394,May,Website,25.3,yes,no,200,no,0
+L0395,May,Cold call,4.6,yes,no,1200,no,0
+L0396,Mar,Cold call,38.5,no,yes,1200,no,0
+L0397,Feb,Website,18.3,yes,no,1200,no,0
+L0398,Feb,Website,4.0,yes,no,800,no,0
+L0399,Jun,Cold call,61.0,no,no,200,no,0
+L0400,Jun,Website,15.4,no,yes,350,yes,1
+L0401,Jun,Referral,71.8,yes,no,800,no,0
+L0402,May,Cold call,3.5,no,no,1200,yes,0
+L0403,Apr,Website,71.2,no,no,500,yes,1
+L0404,Jun,Website,19.8,yes,no,350,no,0
+L0405,May,Website,41.2,yes,no,1200,no,0
+L0406,Feb,Website,31.3,yes,no,2500,no,0
+L0407,Apr,Website,12.5,no,no,200,no,0
+L0408,May,Cold call,50.6,no,no,200,no,0
+L0409,Feb,Cold call,20.4,no,no,800,no,0
+L0410,Feb,Cold call,8.0,yes,yes,200,no,0
+L0411,Mar,Cold call,55.1,yes,no,200,no,0
+L0412,Apr,Cold call,4.0,no,yes,500,yes,1
+L0413,May,Referral,71.6,no,yes,350,no,0
+L0414,Apr,Referral,3.3,yes,no,2500,yes,1
+L0415,Apr,Cold call,56.3,no,no,500,no,0
+L0416,Jun,Referral,61.5,yes,no,1200,no,0
+L0417,Jun,Website,20.9,no,no,200,no,0
+L0418,Jan,Website,33.2,yes,no,800,yes,1
+L0419,Jan,Website,5.8,yes,yes,1200,no,0
+L0420,May,Cold call,0.5,no,yes,350,no,0
+L0421,Apr,Website,23.6,yes,no,800,no,0
+L0422,Mar,Cold call,71.0,no,no,350,no,0
+L0423,Apr,Event,0.9,yes,no,500,yes,1
+L0424,Apr,Website,0.5,no,no,2500,no,0
+L0425,Mar,Website,25.4,yes,no,2500,no,0
+L0426,Jan,Website,3.8,no,yes,500,yes,1
+L0427,Mar,Website,2.7,no,no,2500,no,0
+L0428,Apr,Website,2.8,no,no,800,no,0
+L0429,Apr,Cold call,63.4,no,yes,200,no,0
+L0430,Apr,Cold call,63.1,no,no,350,no,0
+L0431,Jun,Website,43.5,yes,no,800,no,0
+L0432,Apr,Cold call,26.3,no,no,2500,no,0
+L0433,Apr,Website,11.5,yes,no,2500,no,0
+L0434,Mar,Referral,28.1,no,yes,800,yes,1
+L0435,Apr,Cold call,44.4,no,no,200,no,0
+L0436,Apr,Cold call,0.3,yes,no,1200,no,0
+L0437,Jan,Cold call,22.6,no,yes,500,no,0
+L0438,Apr,Event,3.2,no,no,500,no,0
+L0439,Jun,Cold call,1.7,no,no,800,no,0
+L0440,Jan,Referral,39.1,yes,yes,2500,no,0
+L0441,Apr,Website,14.6,no,no,200,no,0
+L0442,Mar,Referral,2.7,yes,no,500,no,0
+L0443,Mar,Website,55.1,yes,yes,1200,yes,1
+L0444,Mar,Cold call,63.7,no,no,800,no,0
+L0445,Apr,Event,33.2,no,no,1200,no,0
+L0446,Mar,Website,38.8,yes,no,1200,yes,1
+L0447,Apr,Cold call,9.7,yes,no,500,no,0
+L0448,Jun,Website,16.3,no,yes,350,no,0
+L0449,Jan,Website,0.7,yes,yes,2500,yes,1
+L0450,Jun,Referral,53.7,yes,yes,2500,yes,1
+L0451,Jun,Cold call,9.9,no,yes,1200,no,0
+L0452,Jun,Website,53.6,yes,yes,2500,yes,1
+L0453,Mar,Website,61.3,no,no,200,no,0
+L0454,May,Cold call,1.7,yes,no,200,no,0
+L0455,Jun,Event,42.5,no,no,500,no,0
+L0456,Jun,Event,22.5,no,yes,1200,no,0
+L0457,Jun,Cold call,71.4,no,yes,500,no,0
+L0458,Mar,Event,1.5,no,yes,800,yes,1
+L0459,Jan,Cold call,1.1,yes,no,800,no,0
+L0460,Mar,Event,2.2,no,yes,350,no,0
+L0461,Mar,Event,18.0,no,no,500,no,0
+L0462,May,Website,1.3,no,no,1200,no,0
+L0463,Apr,Website,71.3,no,yes,1200,no,1
+L0464,Jan,Cold call,69.9,yes,yes,2500,no,0
+L0465,Jan,Event,2.6,no,no,1200,no,0
+L0466,May,Referral,62.9,yes,yes,200,yes,1
+L0467,Mar,Website,9.0,yes,no,350,no,0
+L0468,May,Event,36.6,yes,no,800,no,0
+L0469,Apr,Website,2.0,yes,no,1200,no,0
+L0470,Jan,Cold call,36.8,no,yes,2500,no,0
+L0471,Mar,Cold call,32.0,yes,no,2500,no,0
+L0472,Feb,Event,17.1,yes,no,500,no,0
+L0473,Apr,Cold call,2.4,no,no,200,no,0
+L0474,Mar,Event,34.8,no,yes,200,no,0
+L0475,Apr,Cold call,4.4,yes,no,500,no,0
+L0476,Jun,Cold call,1.6,no,yes,200,no,0
+L0477,May,Website,2.1,no,no,2500,no,0
+L0478,Jun,Cold call,2.0,yes,no,800,no,0
+L0479,Mar,Referral,31.0,no,no,200,no,0
+L0480,Jun,Event,15.1,no,no,800,no,0
+L0481,Feb,Cold call,4.0,no,no,2500,no,0
+L0482,Mar,Website,3.5,no,yes,1200,no,0
+L0483,Mar,Website,3.6,no,no,500,no,0
+L0484,Feb,Referral,21.7,yes,yes,200,yes,1
+L0485,Jun,Cold call,9.7,no,yes,500,no,0
+L0486,Jan,Referral,38.6,no,no,350,no,0
+L0487,Feb,Event,17.6,yes,no,800,no,0
+L0488,May,Cold call,2.4,no,no,2500,no,0
+L0489,May,Website,3.4,no,yes,350,yes,1
+L0490,Jun,Referral,32.6,yes,yes,2500,yes,1
+L0491,Jun,Cold call,9.3,yes,yes,800,no,0
+L0492,Jun,Website,18.3,yes,yes,800,yes,1
+L0493,Jan,Event,18.8,yes,yes,500,no,0
+L0494,Jun,Referral,0.4,yes,yes,200,yes,1
+L0495,Mar,Referral,1.0,no,no,350,yes,1
+L0496,Jan,Website,12.8,yes,no,500,no,0
+L0497,May,Website,71.6,yes,no,2500,yes,1
+L0498,Jan,Cold call,31.5,no,no,1200,no,0
+L0499,Mar,Referral,70.6,no,no,500,yes,1
+L0500,Mar,Cold call,39.8,no,no,2500,no,0
+L0501,Mar,Website,31.3,no,no,200,yes,1
+L0502,Jun,Website,38.2,yes,no,1200,no,0
+L0503,Mar,Referral,15.9,no,yes,800,no,0
+L0504,May,Cold call,42.6,no,no,350,no,0
+L0505,Jan,Cold call,5.5,no,no,200,no,0
+L0506,Jun,Cold call,68.8,yes,no,800,no,0
+L0507,Apr,Cold call,43.1,no,no,200,no,0
+L0508,Apr,Cold call,0.8,no,no,350,no,0
+L0509,Feb,Website,0.6,no,no,800,no,0
+L0510,Mar,Cold call,26.6,no,no,2500,no,0
+L0511,Apr,Cold call,46.4,yes,no,1200,no,0
+L0512,Apr,Cold call,3.7,no,yes,500,no,0
+L0513,Mar,Event,61.7,yes,no,200,no,0
+L0514,Jan,Cold call,44.8,no,no,350,yes,1
+L0515,Mar,Website,3.7,no,yes,1200,no,0
+L0516,Jun,Cold call,6.4,no,yes,200,no,0
+L0517,May,Website,30.6,no,no,800,no,0
+L0518,Jan,Cold call,3.2,no,yes,800,no,0
+L0519,Feb,Referral,1.6,yes,yes,1200,yes,1
+L0520,Jan,Website,14.2,yes,no,2500,no,0
+L0521,Apr,Event,53.2,no,no,1200,no,0
+L0522,Jun,Referral,48.3,yes,no,200,no,0
+L0523,Jun,Website,0.6,yes,no,200,yes,1
+L0524,Jun,Cold call,31.3,no,no,1200,no,0
+L0525,Mar,Cold call,0.6,no,no,350,no,0
+L0526,Jan,Cold call,29.5,no,yes,800,no,0
+L0527,May,Cold call,66.2,no,no,200,no,0
+L0528,Apr,Cold call,0.5,no,no,800,no,0
+L0529,Apr,Cold call,1.6,no,yes,1200,yes,1
+L0530,May,Cold call,20.4,no,no,800,no,0
+L0531,Jan,Event,25.6,yes,yes,500,no,0
+L0532,May,Website,45.1,no,no,1200,no,0
+L0533,Mar,Cold call,61.1,yes,no,200,no,0
+L0534,Jan,Website,3.9,no,no,800,yes,1
+L0535,Apr,Website,70.5,yes,no,800,no,0
+L0536,May,Cold call,2.2,no,yes,2500,no,0
+L0537,Jan,Cold call,11.8,no,no,1200,yes,0
+L0538,Apr,Event,5.6,no,yes,200,no,0
+L0539,May,Website,3.1,yes,no,800,yes,0
+L0540,May,Event,23.8,yes,no,500,no,0
+L0541,Mar,Event,1.8,no,no,800,no,0
+L0542,Jun,Website,40.4,no,no,200,no,0
+L0543,Mar,Referral,2.2,no,no,2500,yes,1
+L0544,Jun,Referral,31.1,yes,yes,200,yes,1
+L0545,May,Event,51.5,yes,yes,1200,no,0
+L0546,Jan,Referral,29.8,no,no,200,no,0
+L0547,Mar,Website,20.0,no,no,500,no,0
+L0548,Jan,Cold call,35.9,no,no,2500,no,0
+L0549,Apr,Cold call,40.2,no,no,500,no,0
+L0550,Mar,Website,16.3,yes,yes,1200,no,0
+L0551,Apr,Referral,3.7,yes,no,800,yes,1
+L0552,May,Referral,2.7,no,yes,1200,yes,1
+L0553,Mar,Cold call,67.9,yes,yes,800,no,0
+L0554,Jun,Referral,51.4,no,yes,1200,yes,1
+L0555,May,Cold call,1.6,yes,no,800,no,0
+L0556,Apr,Website,18.2,yes,yes,500,yes,1
+L0557,Apr,Website,70.8,yes,no,1200,no,0
+L0558,Jun,Website,35.9,yes,yes,200,yes,1
+L0559,Jun,Website,19.6,no,yes,2500,no,0
+L0560,Mar,Website,50.2,no,yes,2500,no,0
+L0561,Mar,Event,0.8,yes,no,1200,no,0
+L0562,May,Cold call,37.4,no,no,1200,no,0
+L0563,Jan,Website,1.4,yes,no,500,yes,1
+L0564,Jun,Website,64.4,no,no,1200,no,0
+L0565,Apr,Cold call,5.3,no,yes,200,no,0
+L0566,Feb,Event,62.2,yes,yes,200,no,0
+L0567,Feb,Cold call,20.0,no,yes,200,no,0
+L0568,Jun,Website,42.6,no,no,1200,no,0
+L0569,Jun,Event,45.1,no,yes,350,yes,1
+L0570,Feb,Cold call,3.0,no,yes,1200,no,0
+L0571,Apr,Website,6.1,yes,no,200,no,0
+L0572,May,Cold call,10.6,no,yes,200,no,0
+L0573,Feb,Cold call,59.4,no,yes,500,no,0
+L0574,May,Website,3.9,yes,yes,1200,no,0
+L0575,Feb,Referral,3.8,yes,yes,350,yes,1
+L0576,Mar,Referral,30.1,no,no,800,no,0
+L0577,Apr,Website,0.6,no,no,200,yes,1
+L0578,Jun,Cold call,27.1,no,yes,2500,yes,1
+L0579,Feb,Cold call,27.4,no,no,800,no,0
+L0580,Apr,Website,65.1,yes,no,200,no,0
+L0581,Apr,Cold call,71.3,no,yes,2500,no,0
+L0582,Apr,Cold call,38.2,no,yes,200,no,0
+L0583,Apr,Cold call,62.7,no,no,200,no,0
+L0584,Apr,Cold call,2.9,yes,yes,2500,no,0
+L0585,Apr,Event,36.2,no,yes,500,yes,0
+L0586,Jun,Website,0.5,yes,no,2500,no,0
+L0587,Mar,Website,30.5,no,no,350,no,0
+L0588,Feb,Website,65.3,yes,no,350,no,0
+L0589,Mar,Website,18.1,yes,no,800,yes,1
+L0590,May,Referral,15.1,yes,yes,1200,yes,1
+L0591,May,Cold call,49.2,no,yes,500,no,0
+L0592,Jun,Cold call,3.9,no,yes,1200,no,0
+L0593,Feb,Referral,1.5,yes,no,200,yes,1
+L0594,Feb,Cold call,19.9,no,yes,2500,no,0
+L0595,Jan,Event,7.3,yes,no,2500,no,0
+L0596,Jun,Referral,51.5,yes,no,350,yes,1
+L0597,Feb,Cold call,2.2,yes,yes,800,yes,1
+L0598,Apr,Website,16.4,no,no,500,no,0
+L0599,May,Website,1.2,no,no,2500,no,0
+L0600,Mar,Cold call,1.0,no,yes,2500,no,0

@@ -6,9 +6,9 @@
 
 ## Watch
 
-- [Use Claude Better Than 99% of People](https://www.youtube.com/watch?v=5aUgDDWd4-k), Futurepedia (16 min).
-- [Claude Connectors Tutorial for Beginners](https://www.youtube.com/watch?v=FpRNId-jeTQ), Kevin Stratvert (6 min).
-- [Lessons from 1,000+ hours of Claude Code](https://www.youtube.com/watch?v=45K3zHckCnQ), Nick Saraev (26 min). Extra, once you use Claude Code.
+- [Use Claude Better Than 99% of People](https://www.youtube.com/watch?v=5aUgDDWd4-k), Futurepedia (16 min, 2026, 860,000 views).
+- [Claude Connectors Tutorial for Beginners](https://www.youtube.com/watch?v=FpRNId-jeTQ), Kevin Stratvert (6 min, 2026, 101,000 views).
+- [Lessons from 1,000+ hours of Claude Code](https://www.youtube.com/watch?v=45K3zHckCnQ), Nick Saraev (26 min, 2026, 266,000 views). Extra, once you use Claude Code.
 
 ## Take a course
 
@@ -49,6 +49,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 You checked three facts and know which file each came from.
+
+## Finished early? The harder version
+
+Give the same prompt to two different AI assistants. Mark both answers against the original files.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

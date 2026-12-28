@@ -6,8 +6,9 @@
 
 ## Watch
 
-- [n8n Quick Start: Build Your First Workflow](https://www.youtube.com/watch?v=4cQWJViybAQ), n8n (15 min).
-- [Zapier AI Tutorial for Beginners](https://www.youtube.com/watch?v=JtdUgJGI_Oo), Kevin Stratvert (20 min).
+- [n8n Quick Start: Build Your First Workflow](https://www.youtube.com/watch?v=4cQWJViybAQ), n8n (15 min, 2025, 1 million views).
+- [Zapier AI Tutorial for Beginners](https://www.youtube.com/watch?v=JtdUgJGI_Oo), Kevin Stratvert (20 min, 2024, 793,000 views). If you prefer Zapier.
+- [Master 80% of n8n in 36 Minutes](https://www.youtube.com/watch?v=e3OV3LnrS7o), Futurepedia (36 min, 2025, 904,000 views). Extra.
 
 ## Take a course
 
@@ -49,6 +50,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Eight of ten drafts needed no change.
+
+## Finished early? The harder version
+
+Let the automation sort work into easy and hard. It drafts the easy ones and only flags the hard ones.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

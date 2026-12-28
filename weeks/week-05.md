@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [Master Claude for Data Analysis in 10 Minutes](https://www.youtube.com/watch?v=baF7fVLEN4Q), James Blue (9 min).
-- [How to Use Claude for Excel](https://www.youtube.com/watch?v=9OsKjq_rVXc), Kevin Stratvert (9 min).
+- [Don't Give AI Your Data: How I Use Claude Code for Data Analysis](https://www.youtube.com/watch?v=IPKOx66fogE), Thu Vu (17 min, 2026, 289,000 views). Watch this before you upload anything private.
+- [How to Use Claude for Excel](https://www.youtube.com/watch?v=9OsKjq_rVXc), Kevin Stratvert (9 min, 334,000 views).
 
 ## Take a course
 
@@ -49,6 +49,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 It catches all five bad rows.
+
+## Finished early? The harder version
+
+Add a check that compares this month with last month and explains the biggest change.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

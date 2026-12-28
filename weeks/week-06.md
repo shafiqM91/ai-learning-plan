@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [Claude's new dashboards (12 minutes)](https://www.youtube.com/watch?v=3BkoIxN-EXs), Ben AI (13 min).
-- [AI dashboards with Claude Motion](https://www.youtube.com/watch?v=CwwJQYOYlXQ), AI Impact (11 min). Claude Motion needs a Team or Enterprise plan. Watch for design ideas.
+- [Claude's new dashboards (12 minutes)](https://www.youtube.com/watch?v=3BkoIxN-EXs), Ben AI (13 min, 2026, 275,000 views).
+- [AI dashboards with Claude Motion](https://www.youtube.com/watch?v=CwwJQYOYlXQ), AI Impact (11 min, 2026, 126,000 views). Claude Motion needs a Team or Enterprise plan. Watch for design ideas.
 
 ## Take a course
 
@@ -24,6 +24,7 @@ One is enough. Do it inside your weekly hours, and keep the project first. Befor
 3. Build it with the prompt below.
 4. Check each number against the source.
 5. Ask someone to use it without help. Watch where they hesitate.
+6. Go deeper (optional, 12 hours): [predict which leads will buy](../practice/lead-conversion/README.md), six lessons with practice data and answers.
 
 ## Prompt to adapt
 
@@ -47,6 +48,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Someone made a decision from it in under a minute.
+
+## Finished early? The harder version
+
+Add a prediction with an honest score. The [lead conversion training](../practice/lead-conversion/README.md) shows how.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

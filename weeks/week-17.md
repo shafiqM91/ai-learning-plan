@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [How to secure Claude AI for your Business](https://www.youtube.com/watch?v=Viy7cEd0Iw8), T-Minus365 (20 min).
-- [Top 5 Tools for AI Governance and Compliance](https://www.youtube.com/watch?v=bYPLhJbhzrw), AI Future (10 min). Shows tools big companies buy. Learn the categories, you don't need them.
+- [How to secure Claude AI for your Business](https://www.youtube.com/watch?v=Viy7cEd0Iw8), T-Minus365 (20 min, 2026, 18,000 views).
+- [What Is a Prompt Injection Attack?](https://www.youtube.com/watch?v=jrHRe9lSqqA), IBM Technology (11 min, 2024, 317,000 views). The most common trick used against AI tools.
 
 ## Take a course
 
@@ -50,6 +50,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Everyone on the team can say what they must never paste into AI.
+
+## Finished early? The harder version
+
+Ask a colleague to attack your agent for 30 minutes. Fix what they find and test again.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

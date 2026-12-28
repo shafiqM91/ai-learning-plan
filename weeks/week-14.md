@@ -48,6 +48,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 
 A colleague got a good result without your help.
 
+## Finished early? The harder version
+
+Write ten test cases for the skill and record how many pass before and after each change.
+
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
 ---

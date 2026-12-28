@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [AI Evals Explained](https://www.youtube.com/watch?v=_Er8Hao_gmQ), Aishwarya Srinivasan (23 min).
-- [Error Analysis](https://www.youtube.com/watch?v=e2i6JbU2R-s), Hamel Husain (12 min).
+- [The Most Important Skill for AI Engineers: Evals Explained](https://www.youtube.com/watch?v=MltkRz94SWA), Aish Reganti (18 min, 2026, 276,000 views).
+- [Error Analysis](https://www.youtube.com/watch?v=e2i6JbU2R-s), Hamel Husain (12 min, 2025, 10,000 views).
 
 ## Take a course
 
@@ -24,6 +24,7 @@ One is enough. Do it inside your weekly hours, and keep the project first. Befor
 3. Mark each one right, wrong or unsafe.
 4. Group the mistakes and fix the biggest group first.
 5. Test all 40 again after every change.
+6. Decide whether it earns its place, with [six questions](../practice/is-ai-worth-it.md).
 
 ## Prompt to adapt
 
@@ -44,6 +45,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 You can state the score, and what it still gets wrong.
+
+## Finished early? The harder version
+
+Let a second AI mark the answers, then check 20 of its marks yourself. If you often disagree, don't trust the marker.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

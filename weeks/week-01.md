@@ -6,8 +6,9 @@
 
 ## Watch
 
-- [AI Foundations for Absolute Beginners](https://www.youtube.com/watch?v=tchN4xa4pfg), freeCodeCamp (53 min).
-- [Business Process Mapping 101](https://www.youtube.com/watch?v=zGB9SScvoQU), OpsKings (13 min).
+- [Large Language Models explained briefly](https://www.youtube.com/watch?v=LPZh9BOjkQs), 3Blue1Brown (8 min, 2024, 9.2 million views). Start here.
+- [AI Foundations for Absolute Beginners](https://www.youtube.com/watch?v=tchN4xa4pfg), freeCodeCamp (53 min). Go deeper, if you are new.
+- [Business Process Mapping 101](https://www.youtube.com/watch?v=zGB9SScvoQU), OpsKings (13 min, 2024, 137,000 views).
 
 ## Take a course
 
@@ -19,7 +20,7 @@ One is enough. Do it inside your weekly hours, and keep the project first. Befor
 
 ## Do
 
-1. Watch the AI basics video. Write down three things AI does badly.
+1. Watch the short video on how AI models work. Write down three things AI does badly.
 2. Pick one task you do every week that annoys you.
 3. Write each step: who does it, what they use, how long it takes and where it goes wrong.
 4. Ask Claude to draw it as a simple flow using the prompt below.
@@ -48,6 +49,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Someone else can follow your map without asking you anything.
+
+## Finished early? The harder version
+
+Map a job that passes through three people. Measure the waiting time between them as well as the work.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

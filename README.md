@@ -8,6 +8,8 @@ A practical plan for people who know their work but don't write code. About 15 h
 
 The start prompt interviews you about your job, your sector, your past work, your goals and your limits. Then Claude suggests projects that fit, tells you which tools to connect and builds your own schedule. After each session you say where you stopped, and it updates your tracker.
 
+You don't need all 20 weeks. **[Find your route](ROUTES.md)** by goal, level and sector, or use the plan finder on the [web page](https://shafiqm91.github.io/ai-learning-plan/). It takes a minute and writes your start prompt for you.
+
 ## The 20 weeks
 
 | Week | Topic | You finish with |
@@ -32,6 +34,8 @@ The start prompt interviews you about your job, your sector, your past work, you
 | 18 | [Help people actually use it](weeks/week-18.md) | A one-hour training and a one-page guide |
 | 19 | [Run a real pilot](weeks/week-19.md) | A two-week test with a before and after |
 | 20 | [Tell the story](weeks/week-20.md) | A case study and your plan for what comes next |
+
+**Want to go technical?** The optional [builder track](builder/README.md) adds Python, document search, testing and agents that hold up in real use. It's for people who want to build AI apps for a living.
 
 ## How you learn
 
@@ -62,11 +66,17 @@ Claude Code needs a paid Claude plan. The free Claude chat works too, but you ke
 | File | Use it for |
 |---|---|
 | [START-HERE.md](START-HERE.md) | Setup, step by step, for paid and free Claude |
+| [ROUTES.md](ROUTES.md) | Your route by goal and level, and a first project by sector |
 | [PROMPT.md](PROMPT.md) | The start prompt and the weekly prompt |
 | [SETUP.md](SETUP.md) | What to connect, when, and how to do it safely |
 | [PROMPTING.md](PROMPTING.md) | How to ask for what you want, including video |
 | [PROJECTS.md](PROJECTS.md) | Project ideas by type, sector and real-world problem |
 | [practice](practice/README.md) | One report built four ways, with every click shown |
+| [Lead conversion training](practice/lead-conversion/README.md) | Predict which leads will buy, and prove how often you are right |
+| [Six Claude projects](practice/claude-projects/README.md) | Build real tools, with practice files and right answers |
+| [Ask my notes](practice/ask-my-notes/README.md) | See how assistants find answers in documents. Works offline |
+| [Is it worth it?](practice/is-ai-worth-it.md) | Six questions and a worked example, before anyone pays for AI |
+| [builder](builder/README.md) | The optional technical track |
 | [CERTIFICATES.md](CERTIFICATES.md) | Which courses give certificates, and which to choose |
 | weeks | A guide for each week |
 | progress | Your tracker |
@@ -100,7 +110,7 @@ Every week has a course. This table shows which ones give you something to put o
 
 ## About the videos
 
-All are free on YouTube. I chose them for topic, date and length from their titles, descriptions and chapters, and I haven't watched every one in full. Many creators sell courses or tools in the description. You don't need to buy anything. If a video is out of date, tell me and I'll replace it.
+All are free on YouTube. For each topic I looked for well-watched videos, then checked the date, length and whether it fits people who don't code. Views show that a video is popular, not that it's right, so a smaller one stays when it fits the task better. Views were read on 28 December 2026. Where none are shown, I couldn't confirm them that day. I haven't watched every one in full. Many creators sell courses or tools in the description. You don't need to buy anything. If a video is out of date, tell me and I'll replace it.
 
 ## Three rules
 

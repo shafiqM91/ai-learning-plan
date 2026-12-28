@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [AI Adoption Framework: 5 Steps](https://www.youtube.com/watch?v=ycx_p6lXmuI), Duke University (21 min).
-- [Why AI Adoption Fails](https://www.youtube.com/watch?v=BCQcC7nClts), Whatfix (6 min). Made by a company that sells software for this.
+- [AI Adoption Framework: 5 Steps](https://www.youtube.com/watch?v=ycx_p6lXmuI), Duke University (21 min, 2025, 3,000 views).
+- [Why AI Adoption Fails](https://www.youtube.com/watch?v=BCQcC7nClts), Whatfix (6 min, 2025, under 1,000 views). Made by a company that sells software for this.
 
 ## Take a course
 
@@ -46,6 +46,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 At least half the group still use it a week later.
+
+## Finished early? The harder version
+
+Train one person to teach the next group without you.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

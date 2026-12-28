@@ -16,6 +16,10 @@ The best project solves a problem you've seen yourself. You'll know when the ans
 | **AI agent** | Answers or acts using your information | Price and stock questions | 15, 16 |
 | **Safety check** | Protects people and data | AI rules for a team | 17 |
 
+**Not sure which to pick?** [ROUTES.md](ROUTES.md) matches your goal, sector and level to a first project in three sizes.
+
+**Practice first?** [Build six real things with Claude](practice/claude-projects/README.md) has files and right answers. In sales, fundraising or credit, try [predicting which leads will buy](practice/lead-conversion/README.md). Want to know how assistants find answers in documents? [Ask my notes](practice/ask-my-notes/README.md) takes two hours and works offline.
+
 ## By sector
 
 | Your work | Dashboard | Automation or agent | App, site or video |

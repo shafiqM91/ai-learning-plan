@@ -24,7 +24,7 @@ You don't need to know code. Claude Code is the part of Claude that can open a f
 4. **Choose the folder.** Near the message box, choose **Local**, then **Open folder**, and pick the folder you unzipped. It should be the one with README inside.
 5. **Choose Manual mode** near the message box. Claude will then ask before it changes anything.
 6. **Paste the start prompt** into the message box and press Enter.
-7. **Answer the questions.** It asks in five short rounds. Say "skip" to anything.
+7. **Answer the questions.** First you choose your goal, level and sector from lists. Then it asks five short rounds about your work. Say "skip" to anything. If you used the plan finder on the web page, your choices are already in the prompt.
 8. **Check the result.** You should now have three new files: my-profile, my-projects and progress.
 
 The buttons move sometimes. If yours look different, see [Claude's own guide](https://code.claude.com/docs/en/desktop-quickstart).
@@ -36,7 +36,7 @@ The buttons move sometimes. If yours look different, see [Claude's own guide](ht
 1. Go to [claude.ai](https://claude.ai) and make a free account.
 2. Download and unzip the kit, as in way 1.
 3. Create a **Project** and call it "My AI plan".
-4. Add these files to it: PROMPT, SETUP, PROMPTING, PROJECTS and CERTIFICATES.
+4. Add these files to it: PROMPT, ROUTES, SETUP, PROMPTING, PROJECTS and CERTIFICATES.
 5. Start a chat inside that project, paste the start prompt and answer the questions.
 6. Copy your profile and project list into a document. Add them to the project too.
 7. Each week, add that week's file from the weeks folder, then paste the weekly prompt.

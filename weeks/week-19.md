@@ -6,7 +6,7 @@
 
 ## Watch
 
-- [How to Set Up Claude for Small Business](https://www.youtube.com/watch?v=e8Ywi7AprYw), AI Master (18 min). Contains a sponsor message.
+- [How to Set Up Claude for Small Business](https://www.youtube.com/watch?v=e8Ywi7AprYw), AI Master (18 min, 2026, 108,000 views). Contains a sponsor message.
 - [A Practical AI Agent Workflow for Companies](https://www.youtube.com/watch?v=8rVQuZlRaqo), Nick Saraev (19 min).
 
 ## Take a course
@@ -48,6 +48,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 You have a before, an after, and an honest answer to 'did it help?'
+
+## Finished early? The harder version
+
+Compare a cheaper AI model with the one you used. Is the quality still good enough?
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

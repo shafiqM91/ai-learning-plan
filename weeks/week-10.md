@@ -6,7 +6,7 @@
 
 ## Watch
 
-- [Make your hooks impossible to skip](https://www.youtube.com/watch?v=2byPP_9F0-Q), Kallaway (16 min).
+- [Make your hooks impossible to skip](https://www.youtube.com/watch?v=2byPP_9F0-Q), Kallaway (16 min, 2025, 1.3 million views).
 - [How Social Media Algorithms Actually Work](https://www.youtube.com/watch?v=8cQidXgtGmU), Kallaway (17 min).
 - [How to Use ElevenLabs AI](https://www.youtube.com/watch?v=yDTbAxJ3sKI), Kevin Stratvert (11 min). Extra, for an AI voice. The free plan is not for commercial use.
 
@@ -49,6 +49,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 You can say which opening held people longest, with the number.
+
+## Finished early? The harder version
+
+Change only one thing between two videos, so you know what made the difference.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

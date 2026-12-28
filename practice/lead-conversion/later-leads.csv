@@ -1,0 +1,201 @@
+lead_id,month,source,reply_hours,asked_price,site_visit,deal_value,contract_sent,won
+L0601,Jul,Cold call,60.2,no,no,350,no,0
+L0602,Aug,Event,0.9,no,no,350,no,0
+L0603,Jul,Cold call,38.1,no,no,350,yes,0
+L0604,Aug,Website,57.4,yes,no,500,no,0
+L0605,Jul,Website,62.0,no,no,200,yes,1
+L0606,Jul,Cold call,0.3,no,no,200,no,0
+L0607,Jul,Cold call,3.7,yes,no,200,no,0
+L0608,Aug,Referral,3.7,no,yes,2500,yes,1
+L0609,Aug,Website,3.0,no,no,350,yes,1
+L0610,Jul,Cold call,54.4,no,no,2500,no,0
+L0611,Aug,Cold call,37.7,no,yes,350,no,0
+L0612,Aug,Cold call,0.3,no,no,2500,no,0
+L0613,Jul,Referral,1.9,yes,no,1200,yes,1
+L0614,Jul,Cold call,3.5,no,yes,500,no,1
+L0615,Aug,Cold call,38.7,no,no,350,no,0
+L0616,Aug,Referral,3.8,no,yes,350,yes,1
+L0617,Aug,Website,33.8,yes,no,500,no,0
+L0618,Jul,Website,40.3,yes,no,2500,no,0
+L0619,Jul,Cold call,5.3,no,yes,800,no,0
+L0620,Aug,Cold call,4.0,no,no,200,yes,1
+L0621,Jul,Cold call,41.6,no,no,500,no,0
+L0622,Jul,Cold call,3.2,no,no,200,yes,0
+L0623,Aug,Cold call,3.5,yes,yes,200,yes,1
+L0624,Jul,Website,3.6,no,yes,500,yes,1
+L0625,Jul,Referral,50.5,yes,no,500,yes,1
+L0626,Jul,Event,3.1,yes,no,350,no,0
+L0627,Jul,Website,1.9,yes,no,200,yes,1
+L0628,Aug,Cold call,39.4,no,no,200,no,0
+L0629,Aug,Cold call,1.6,yes,no,2500,no,0
+L0630,Jul,Website,3.4,no,no,500,no,0
+L0631,Jul,Cold call,3.3,no,no,1200,yes,1
+L0632,Jul,Event,2.1,yes,no,2500,no,0
+L0633,Jul,Website,23.2,no,no,800,no,0
+L0634,Aug,Referral,33.5,no,yes,200,yes,1
+L0635,Aug,Cold call,51.7,yes,no,350,no,0
+L0636,Aug,Cold call,33.2,no,yes,800,no,0
+L0637,Jul,Cold call,1.3,no,no,500,no,0
+L0638,Jul,Referral,0.3,no,yes,1200,yes,1
+L0639,Jul,Cold call,24.1,yes,no,200,yes,1
+L0640,Aug,Website,51.4,yes,no,350,yes,1
+L0641,Aug,Event,65.3,yes,no,2500,no,0
+L0642,Jul,Cold call,56.7,no,yes,350,no,0
+L0643,Aug,Website,25.7,yes,no,2500,no,0
+L0644,Jul,Website,3.2,no,no,200,no,0
+L0645,Jul,Website,9.5,yes,no,1200,no,0
+L0646,Aug,Website,28.9,yes,no,1200,no,0
+L0647,Jul,Website,1.4,yes,yes,800,yes,1
+L0648,Jul,Referral,58.2,no,yes,500,yes,0
+L0649,Jul,Event,4.1,no,no,800,no,0
+L0650,Aug,Website,31.9,yes,no,800,no,0
+L0651,Jul,Website,2.5,no,no,350,yes,0
+L0652,Jul,Event,70.8,yes,no,800,no,0
+L0653,Jul,Website,72.0,yes,yes,1200,no,0
+L0654,Jul,Cold call,1.9,no,no,500,no,0
+L0655,Jul,Website,64.3,no,no,200,no,0
+L0656,Aug,Website,42.3,yes,no,2500,no,0
+L0657,Aug,Cold call,1.5,no,no,2500,no,0
+L0658,Jul,Event,48.2,yes,yes,800,yes,1
+L0659,Jul,Website,12.7,yes,no,500,no,0
+L0660,Aug,Website,3.0,yes,no,2500,yes,0
+L0661,Aug,Website,3.0,no,no,2500,no,0
+L0662,Aug,Cold call,9.9,no,yes,200,no,0
+L0663,Aug,Referral,7.9,no,no,200,no,0
+L0664,Jul,Referral,43.0,no,no,200,no,0
+L0665,Aug,Website,17.6,no,no,200,no,0
+L0666,Jul,Website,5.0,no,yes,350,no,0
+L0667,Jul,Cold call,22.4,no,yes,200,no,0
+L0668,Jul,Referral,49.6,yes,no,2500,no,0
+L0669,Aug,Website,3.9,yes,yes,1200,yes,1
+L0670,Jul,Cold call,56.4,yes,no,1200,no,0
+L0671,Aug,Cold call,0.7,no,yes,500,yes,1
+L0672,Aug,Website,49.9,no,no,350,no,0
+L0673,Jul,Cold call,28.1,no,yes,350,no,0
+L0674,Jul,Cold call,3.7,no,no,800,no,0
+L0675,Jul,Website,3.2,yes,yes,1200,yes,1
+L0676,Jul,Cold call,43.0,no,no,500,no,0
+L0677,Aug,Cold call,1.8,yes,no,500,no,0
+L0678,Aug,Event,0.7,no,no,2500,no,0
+L0679,Jul,Website,13.2,no,yes,200,no,0
+L0680,Aug,Website,71.0,no,no,2500,no,0
+L0681,Jul,Website,3.1,no,yes,350,no,0
+L0682,Aug,Website,35.8,yes,yes,2500,no,0
+L0683,Aug,Website,2.0,no,yes,2500,no,0
+L0684,Aug,Website,1.7,no,no,1200,yes,1
+L0685,Jul,Cold call,40.8,no,no,1200,no,0
+L0686,Aug,Website,3.5,yes,no,1200,yes,1
+L0687,Aug,Cold call,71.4,no,no,500,yes,1
+L0688,Aug,Cold call,1.4,yes,yes,800,no,0
+L0689,Jul,Referral,1.5,no,yes,500,no,0
+L0690,Aug,Cold call,56.8,no,no,200,no,0
+L0691,Aug,Cold call,1.7,yes,no,350,no,0
+L0692,Jul,Event,5.2,yes,no,350,no,0
+L0693,Jul,Website,35.3,no,no,500,no,0
+L0694,Jul,Event,71.5,yes,no,800,no,0
+L0695,Jul,Website,16.9,yes,no,1200,no,0
+L0696,Aug,Event,4.5,yes,yes,2500,no,0
+L0697,Jul,Cold call,61.7,no,no,350,no,0
+L0698,Jul,Cold call,33.2,no,no,500,no,0
+L0699,Aug,Cold call,16.8,no,no,800,yes,0
+L0700,Jul,Referral,8.2,no,no,350,no,0
+L0701,Jul,Referral,17.2,no,no,500,no,0
+L0702,Aug,Website,2.0,no,yes,350,yes,1
+L0703,Aug,Event,10.3,yes,no,800,no,0
+L0704,Jul,Cold call,35.6,yes,no,500,no,0
+L0705,Jul,Website,54.0,yes,no,800,no,0
+L0706,Aug,Cold call,3.2,no,no,350,no,0
+L0707,Aug,Website,3.5,no,yes,2500,yes,1
+L0708,Jul,Referral,1.7,no,no,1200,no,0
+L0709,Jul,Cold call,26.8,no,yes,1200,no,0
+L0710,Aug,Referral,40.5,yes,yes,350,yes,1
+L0711,Aug,Website,19.1,no,yes,1200,no,0
+L0712,Jul,Website,56.6,no,no,800,no,0
+L0713,Aug,Referral,52.1,no,no,350,no,0
+L0714,Aug,Cold call,3.5,no,yes,800,yes,1
+L0715,Jul,Event,2.3,yes,no,500,no,0
+L0716,Jul,Cold call,12.1,no,yes,500,yes,0
+L0717,Jul,Event,24.0,yes,no,500,no,0
+L0718,Aug,Referral,49.5,no,no,500,yes,1
+L0719,Aug,Referral,3.7,no,yes,350,no,0
+L0720,Aug,Event,42.6,no,no,1200,no,0
+L0721,Aug,Website,9.5,yes,no,800,no,0
+L0722,Aug,Website,68.3,no,yes,2500,yes,1
+L0723,Aug,Cold call,2.0,no,yes,2500,yes,1
+L0724,Aug,Website,13.0,no,no,200,no,0
+L0725,Jul,Referral,50.7,no,no,350,no,0
+L0726,Aug,Cold call,3.4,no,no,350,yes,0
+L0727,Jul,Referral,1.3,yes,yes,350,yes,1
+L0728,Jul,Cold call,38.2,no,yes,200,no,0
+L0729,Aug,Referral,28.2,no,no,800,no,0
+L0730,Aug,Referral,46.5,no,no,200,no,0
+L0731,Aug,Cold call,52.1,no,no,350,no,0
+L0732,Jul,Website,43.7,no,no,350,no,0
+L0733,Jul,Website,67.3,yes,no,500,no,0
+L0734,Jul,Website,27.0,yes,yes,500,yes,1
+L0735,Aug,Event,71.9,yes,yes,200,no,0
+L0736,Aug,Cold call,50.6,no,yes,1200,no,0
+L0737,Aug,Cold call,0.7,yes,no,350,no,0
+L0738,Aug,Website,1.6,yes,no,1200,no,0
+L0739,Aug,Referral,3.7,yes,no,350,no,0
+L0740,Aug,Cold call,14.2,no,no,2500,no,0
+L0741,Aug,Event,2.9,no,yes,2500,yes,0
+L0742,Aug,Website,42.6,no,no,1200,no,0
+L0743,Jul,Cold call,38.4,yes,no,200,no,0
+L0744,Jul,Cold call,34.4,no,no,1200,no,0
+L0745,Jul,Website,18.5,yes,no,200,no,0
+L0746,Aug,Cold call,32.8,no,yes,200,no,0
+L0747,Aug,Cold call,49.4,no,no,2500,no,0
+L0748,Jul,Website,36.9,no,no,1200,no,0
+L0749,Aug,Cold call,33.3,no,yes,200,no,0
+L0750,Aug,Website,68.0,no,no,500,no,0
+L0751,Aug,Referral,70.5,yes,no,800,no,0
+L0752,Jul,Website,3.6,no,no,2500,yes,1
+L0753,Jul,Website,21.0,no,no,1200,no,0
+L0754,Jul,Cold call,56.8,no,no,1200,no,0
+L0755,Jul,Event,0.6,yes,no,500,no,0
+L0756,Aug,Cold call,0.7,no,no,350,no,0
+L0757,Aug,Website,3.0,yes,yes,1200,yes,1
+L0758,Aug,Event,58.1,yes,yes,350,yes,1
+L0759,Jul,Referral,2.5,yes,no,1200,no,0
+L0760,Aug,Cold call,42.4,no,no,2500,no,0
+L0761,Jul,Website,41.9,no,no,500,no,0
+L0762,Aug,Referral,0.4,yes,yes,350,yes,1
+L0763,Aug,Event,1.6,yes,no,350,no,0
+L0764,Aug,Referral,64.9,no,no,200,no,0
+L0765,Jul,Event,2.3,yes,no,350,no,0
+L0766,Jul,Website,50.4,yes,yes,200,no,0
+L0767,Jul,Referral,37.5,no,yes,2500,yes,1
+L0768,Jul,Cold call,48.8,no,no,200,no,0
+L0769,Aug,Event,21.9,no,yes,2500,no,0
+L0770,Jul,Cold call,2.9,no,yes,2500,no,0
+L0771,Jul,Cold call,39.3,no,no,2500,no,0
+L0772,Aug,Website,6.2,no,no,350,no,0
+L0773,Jul,Website,37.0,yes,no,800,no,0
+L0774,Jul,Cold call,10.8,no,yes,2500,no,0
+L0775,Aug,Website,2.1,no,no,500,no,0
+L0776,Aug,Cold call,11.5,no,no,1200,no,0
+L0777,Aug,Event,0.5,no,no,1200,yes,0
+L0778,Aug,Cold call,29.4,no,no,2500,no,0
+L0779,Aug,Website,1.2,no,no,350,no,0
+L0780,Aug,Cold call,2.0,yes,no,800,no,0
+L0781,Aug,Referral,50.1,yes,no,2500,no,0
+L0782,Aug,Website,67.8,yes,no,1200,no,1
+L0783,Jul,Website,54.2,yes,no,350,no,0
+L0784,Jul,Cold call,41.3,no,no,800,no,0
+L0785,Jul,Cold call,37.0,no,no,200,no,0
+L0786,Aug,Website,15.8,no,no,350,no,0
+L0787,Jul,Website,0.6,yes,no,500,no,0
+L0788,Jul,Cold call,3.1,no,no,500,no,0
+L0789,Aug,Website,5.1,yes,no,350,no,0
+L0790,Aug,Referral,2.5,no,no,2500,no,0
+L0791,Aug,Website,2.6,yes,yes,350,yes,1
+L0792,Jul,Website,2.1,no,no,2500,no,0
+L0793,Jul,Referral,3.5,no,yes,500,no,0
+L0794,Aug,Cold call,67.5,no,no,1200,no,0
+L0795,Aug,Cold call,1.1,yes,no,200,no,0
+L0796,Aug,Website,21.0,no,no,1200,yes,1
+L0797,Jul,Cold call,0.5,no,yes,1200,yes,1
+L0798,Aug,Cold call,1.8,yes,yes,800,no,0
+L0799,Aug,Website,0.5,no,no,1200,yes,1
+L0800,Aug,Website,47.4,no,yes,1200,no,0

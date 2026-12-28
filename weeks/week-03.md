@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [How to Perform a $15,000 AI Audit](https://www.youtube.com/watch?v=AG_L5ecwXkU), Andrew Dunn (15 min). Use the method. Ignore the price in the title.
-- [How to Perform an AI Audit in 2026](https://www.youtube.com/watch?v=WFW7vb6wXZM), Tom Hartnell (12 min).
+- [How to Perform a $15,000 AI Audit](https://www.youtube.com/watch?v=AG_L5ecwXkU), Andrew Dunn (15 min, 2026, 6,000 views). Use the method. Ignore the price in the title.
+- [How to Perform a $60,000 AI Audit](https://www.youtube.com/watch?v=noivN2hIXLY), Liam Ottley (25 min, 85,000 views). Another view of the same method. He sells courses, and you don't need them.
 
 ## Take a course
 
@@ -48,6 +48,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 At least two of your ten ideas are marked 'don't use AI', with a reason.
+
+## Finished early? The harder version
+
+Audit a team that isn't yours. Interview five people and show them the ranking before you finish it.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

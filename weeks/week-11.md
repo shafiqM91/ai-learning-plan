@@ -7,8 +7,8 @@
 ## Watch
 
 - [Motion Graphics with Claude Code and HyperFrames](https://www.youtube.com/watch?v=m-0syZnWIsg), Phylux Express (11 min).
-- [How to make a SaaS Demo Video](https://www.youtube.com/watch?v=NqfVmc8wrlU), Clueso (5 min). Made by a company that sells a video tool.
-- [Complete Remotion Tutorial for Beginners](https://www.youtube.com/watch?v=0-Uw6O52wI4), Matt Penny (18 min). Extra.
+- [How to make a SaaS Demo Video](https://www.youtube.com/watch?v=NqfVmc8wrlU), Clueso (5 min, 2026, 97,000 views). Made by a company that sells a video tool.
+- [How To Make Motion Graphics with Claude](https://www.youtube.com/watch?v=cDb-wPq0Iyk), Rourke (18 min, 2026, 779,000 views). Extra.
 
 ## Take a course
 
@@ -49,6 +49,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 A new person did the task after one viewing.
+
+## Finished early? The harder version
+
+Make the same walkthrough in a second language, and test it with a native speaker.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

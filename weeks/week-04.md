@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [How to Implement AI in Your Business (Case Study)](https://www.youtube.com/watch?v=UuKBFh-Mafg), Bo Sar (23 min).
-- [AI consultant course](https://www.youtube.com/watch?v=25KVZUg56_s), Nick Saraev (28 min). Extra. The title promises income, so use it only for how to shape an offer.
+- [How to Implement AI in Your Business (Case Study)](https://www.youtube.com/watch?v=UuKBFh-Mafg), Bo Sar (23 min, 2026, 2,000 views).
+- [AI consultant course](https://www.youtube.com/watch?v=25KVZUg56_s), Nick Saraev (28 min, 2026, 218,000 views). Extra. The title promises income, so use it only for how to shape an offer.
 
 ## Take a course
 
@@ -20,7 +20,7 @@ One is enough. Do it inside your weekly hours, and keep the project first. Befor
 ## Do
 
 1. Take your top idea from week 3 and the time you measured in week 1.
-2. Work out: hours saved x hourly cost + mistakes avoided - running cost.
+2. Work out: hours saved x hourly cost + mistakes avoided - running cost. The [worked example](../practice/is-ai-worth-it.md) shows every sum.
 3. Mark every number as measured, estimated or unknown.
 4. Write what happens if it goes wrong and who fixes it.
 5. Give it to a manager or business owner and ask what they don't believe.
@@ -47,6 +47,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 A sceptical reader can see where each number came from.
+
+## Finished early? The harder version
+
+Work out how many mistakes would wipe out the saving. Use [Is it worth it?](../practice/is-ai-worth-it.md)
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

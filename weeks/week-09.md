@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [I Fully Automated My Video Editing with Claude Code](https://www.youtube.com/watch?v=HzXD4GVqXwM), Christian Peverelli (17 min).
-- [Claude + CapCut (Full Tutorial)](https://www.youtube.com/watch?v=LS4CFPLRlRU), Matt Penny (15 min).
+- [I Fully Automated My Video Editing with Claude Code](https://www.youtube.com/watch?v=HzXD4GVqXwM), Christian Peverelli (17 min, 2026, 1.2 million views).
+- [Claude + CapCut (Full Tutorial)](https://www.youtube.com/watch?v=LS4CFPLRlRU), Matt Penny (15 min, 2026, 169,000 views).
 
 ## Take a course
 
@@ -48,6 +48,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 It makes sense with the sound off.
+
+## Finished early? The harder version
+
+Turn your style rules into a template, then edit a second video in half the time.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

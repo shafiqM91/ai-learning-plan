@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [Make A Case Study That Gets Client Work](https://www.youtube.com/watch?v=31Uc5TA8ntA), The Futur (12 min).
-- [33 Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60), Nick Saraev (14 min). Extra, for personal ideas. Skip anything that breaks a device warranty or a site's rules.
+- [Make A Case Study That Gets Client Work](https://www.youtube.com/watch?v=31Uc5TA8ntA), The Futur (12 min, 2020, 95,000 views).
+- [33 Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60), Nick Saraev (14 min, 2026, 2.2 million views). Extra, for personal ideas. Skip anything that breaks a device warranty or a site's rules.
 
 ## Take a course
 
@@ -47,6 +47,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 A stranger understands what changed because of your work.
+
+## Finished early? The harder version
+
+Show how you'd run the project for 100 users: cost, support, security and who owns it.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

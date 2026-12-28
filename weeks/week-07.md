@@ -6,8 +6,8 @@
 
 ## Watch
 
-- [Build a Design System with Claude Code and Claude Design](https://www.youtube.com/watch?v=dwvcgFAP6EE), Mikey Website (25 min).
-- [Build Stunning Websites with Claude Code](https://www.youtube.com/watch?v=_FlKZhdCz_0), Zinho Automates (16 min). Sponsored by a hosting company. You can publish free on GitHub Pages.
+- [Build a Design System with Claude Code and Claude Design](https://www.youtube.com/watch?v=dwvcgFAP6EE), Mikey Website (25 min, 2026, 51,000 views).
+- [Build Stunning Websites with Claude Code](https://www.youtube.com/watch?v=_FlKZhdCz_0), Zinho Automates (16 min, 2026, 79,000 views). Sponsored by a hosting company. You can publish free on GitHub Pages.
 
 ## Take a course
 
@@ -47,6 +47,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 Both people said the right thing after five seconds.
+
+## Finished early? The harder version
+
+Make two versions of the page and test each with five people.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 

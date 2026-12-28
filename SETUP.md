@@ -70,6 +70,29 @@ Steps checked on 26 December 2026 against Claude's guides: [connectors](https://
 
 **What MCP means:** it's the common plug that lets Claude talk to other tools. Most people only need the ready-made connectors.
 
+## Before you put anything on GitHub
+
+Anyone can copy a key or password from a public file and use it. One security company counted [28.65 million new secrets](https://blog.gitguardian.com/the-state-of-secrets-sprawl-2026/) in public GitHub files in 2025. Do this once for each project.
+
+**Check the files first**
+
+1. Ask Claude: "Look through this folder for passwords, keys, tokens, phone numbers, addresses and customer names. List the file and line. Don't show me the secret itself."
+2. Move keys into a file called `.env`. Add `.env` to a file called `.gitignore`, so GitHub never receives it.
+3. Private projects count too. Don't keep passwords there either.
+
+**Then switch on GitHub's own protection** (free for public projects)
+
+1. Open your project on GitHub and click **Settings**.
+2. In the left menu, under Security and quality, click **Advanced Security**.
+3. Click **Enable** next to **Dependency graph**, then **Dependabot alerts**, **Secret scanning** and **Push protection**, wherever you see that button. Push protection stops you when a file contains a key it recognises.
+4. For an app with code, enable **Code scanning** too.
+
+**If a key has already been on GitHub:** make a new one at the company that gave it to you, and switch off the old one. Deleting it from the file isn't enough, because old versions stay in the history.
+
+**Comfortable with a terminal?** GitHub's security team made a free helper called [gh secure](https://github.com/GitHubSecurityLab/gh-secure). `gh secure status` shows what's missing and changes nothing. Look at `gh secure --yes --dry-run` before you let it change anything, then check secret scanning in Settings yourself, because it doesn't switch that on.
+
+These settings are a start. They don't replace checking who can see your data. Steps checked against [GitHub's guide](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-security-and-analysis-settings-for-your-repository) on 28 December 2026.
+
 ## If your internet is slow or costly
 
 - Read the week's steps first, then download videos on Wi-Fi using YouTube's own offline option where you have it.

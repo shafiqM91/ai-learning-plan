@@ -6,8 +6,9 @@
 
 ## Watch
 
-- [n8n Quick Start: Build Your First AI Agent](https://www.youtube.com/watch?v=GuaKeDS6UKU), n8n (21 min).
-- [Demo to Production: a Real Agentic AI System](https://www.youtube.com/watch?v=ZIAzZtKWmbI), Applied with AI (23 min). More technical. Watch it to see the parts, not to copy the code.
+- [AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4), Jeff Su (10 min, 2025, 6.1 million views). Start here.
+- [n8n Quick Start: Build Your First AI Agent](https://www.youtube.com/watch?v=GuaKeDS6UKU), n8n (21 min, 2026, 568,000 views).
+- [Demo to Production: a Real Agentic AI System](https://www.youtube.com/watch?v=ZIAzZtKWmbI), Applied with AI (23 min, 2026, 830,000 views). Extra, more technical. Watch it to see the parts, not to copy the code.
 
 ## Take a course
 
@@ -48,6 +49,10 @@ More ideas: [PROJECTS.md](../PROJECTS.md).
 ## Done when
 
 It says 'I don't know' instead of guessing.
+
+## Finished early? The harder version
+
+Give the agent one safe action, such as saving a draft, and log everything it does.
 
 **Want to skip a task?** Type "skip". Claude explains the main idea, then moves on. **Already know this?** Type "I know this". Claude asks three questions and marks it done if you pass.
 
