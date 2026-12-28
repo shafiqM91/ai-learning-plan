@@ -32,7 +32,7 @@ Prices and plans change, so check [Claude's pricing page](https://claude.com/pri
 2. Say yes only to what this week's project needs.
 3. Test with a harmless question, such as "What are the names of the files in this folder?"
 4. Never paste a password, bank detail or secret key into a chat or a GitHub file.
-5. Ask your employer before connecting any work account.
+5. **Don't connect a work account without written permission** from the person who manages it. Practise on a test account first. [This lesson](practice/connect-tools/README.md) shows how, and has a message you can send.
 6. Once a month, disconnect what you don't use.
 
 ### Example: Google Sheets
