@@ -23,6 +23,7 @@
 | 4. Find out if it's any good | Checking | 2 |
 | 5. Break it on purpose | Checking | 2 |
 | 6. Turn it into a call list | Connected and automatic | 2 |
+| [Final project: 45,000 real sales calls](final-project.md) | A real project, with AI videos and a free Google course | 3 more |
 
 **Skip any task** and Claude still explains the idea. **Already know it?** Type "I know this" and answer three questions.
 
@@ -360,7 +361,7 @@ Tell me honestly if I have too little data, and what to do by hand until I have 
 Then plan the same six steps: read it, rates by hand, model, mark it on later cases, look for leakage, and a list that a person approves.
 ```
 
-**More practice with real outcomes:** the [Bank Marketing data](https://archive.ics.uci.edu/dataset/222/bank+marketing) from UCI holds real, anonymous sales calls and whether each person said yes (free to use with credit, CC BY 4.0). Find the leaking column. *Hint: when do you know how long a call lasted?*
+**Next: the [final project](final-project.md).** Test what you learned on 45,000 real sales calls.
 
 ## Done when
 
