@@ -46,6 +46,16 @@ You don't need all of them. [Your route](ROUTES.md) depends on your goal. Each w
 
 **Want to go technical?** Try the optional [builder track](builder/README.md).
 
+## My personal projects
+
+I built these by directing AI, and each page says what worked and what didn't. You don't need an account to read them.
+
+| Project | What it does |
+|---|---|
+| [Three AI agents](https://github.com/shafiqM91/marjoz-ai-agents) | Find leads, check orders and draft reports. They question each other and people decide |
+| [Shop with an AI meal planner](https://github.com/shafiqM91/marjoz-farms-website) | Turns a week of meals into one grocery basket |
+| [Field sales app](https://github.com/shafiqM91/marjoz-field-agent) | Records customer visits, orders and payments. Still in development |
+
 ## Guides
 
 [What to connect and how to stay safe](SETUP.md) · [Project ideas](PROJECTS.md) · [How to ask AI for what you want](PROMPTING.md) · [Certificates](CERTIFICATES.md) · [The prompts](PROMPT.md)
