@@ -144,6 +144,15 @@
 - **Goal:** one chance per lead, using everything you know at once.
 - **Why not use the table?** A lead can be a referral, with a slow reply and a visit. You can't just add 47% and 41%. A model weighs them together.
 
+**Which kind of regression?** Regression uses past cases to estimate something you don't know yet. The question decides the kind:
+
+| Your question | Kind | Answer looks like |
+|---|---|---|
+| Will this lead buy? | Logistic regression | A chance, such as 46% |
+| How much will they spend? | Linear regression | An amount, such as $1,150 |
+
+You'll build the first kind. Then you'll try the second in step 7.
+
 1. Watch [StatQuest: Logistic Regression](https://www.youtube.com/watch?v=yIYKR4sgzI8) (9 min). For a slower version, watch [Logistic Regression Simply Explained](https://www.youtube.com/watch?v=CuvIc8C3EDI), Super Data Science (18 min).
 2. Watch [Building the First NWSL Expected Goals Model](https://www.youtube.com/watch?v=g_kkRxd1K9g), Dr Chad's Stats Classroom (5 min). A teacher builds an xG model for women's football from a spreadsheet. He uses probit, a close cousin of logistic regression. Look for these:
 
@@ -181,6 +190,16 @@
 6. Do one by hand, so it isn't magic. Harbour Cafe is a referral, had a reply in 2 hours, asked the price and had a visit:
    - Add the weights: -3.31 + 1.95 + 0.94 + 0.65 + 1.56 = **1.79**
    - Turn it into a chance. In any empty cell type `=1/(1+EXP(-1.79))`. You should see about **0.86, or 86%**.
+
+7. Now try to predict an amount. Watch [An Introduction to Linear Regression Analysis](https://www.youtube.com/watch?v=zPG4NjIkCjc), statisticsfun (5 min), then paste this:
+
+   ```text
+   Build a linear regression that predicts deal_value from past-leads.csv, using source, reply_hours (4 hours or less, or more), asked_price and site_visit.
+   Mark it on later-leads.csv. Compare its average miss in dollars with a simple guess that gives every lead the past average deal value.
+   Tell me plainly whether it is better than the simple guess.
+   ```
+
+   It isn't better. The model misses by about $663 on average and the simple guess by about $662. These columns say almost nothing about deal size. **So don't predict it here: use the value from the quote.** Finding out that a model doesn't help is a real result.
 
 ## Lesson 4: find out if it's any good (2 hours)
 
@@ -251,6 +270,36 @@
 
 - **Goal:** new leads come in, the list sorts itself, and a person decides.
 
+**Prediction and priority are two different jobs**
+
+| Step | Question | Who or what answers |
+|---|---|---|
+| 1. Predict | What is likely to happen? | The regression: a 46% chance |
+| 2. Score | What is this lead worth to us? | A rule you choose: chance × deal value = $1,150 |
+| 3. Prioritise | Who do we call first, with the time we have? | You: sort by score, then check the list |
+
+People often call all three "lead scoring". The chance itself can be the score, and some teams score with simple points and no regression at all. What matters is knowing which rule put a lead at the top.
+
+The same predictions can give very different lists. Here are the 200 later leads again, with time for only 40 calls:
+
+| Sort by | Sales | Money from those sales |
+|---|---|---|
+| Chance of buying | **about 21** | about $19,000 |
+| Chance × deal value | 14 | **$24,200** |
+| Biggest deal only | about 8 | about $17,000 |
+
+The model didn't change. The goal did. Want more customers? Sort by chance. Want more money? Sort by chance × value. Ignoring the chance did worst on both.
+
+**Before you go on, answer these:**
+
+1. Lead A has a 70% chance and is worth $200. Lead B has a 20% chance and is worth $1,200. Who do you call first?
+2. A lead has a 90% chance of buying and has already told you they'll sign on Friday. Should they be top of your call list?
+
+**Answers**
+
+1. It depends on the goal. For the most sales, A. For the most money, B: $240 against $140.
+2. Probably not. They're likely to buy anyway, so a call may change little. The model estimates who will buy, not who will buy *because you called*.
+
 **Set it up**
 
 1. In your `Lead practice` sheet, click **File > Import > Upload**. Choose `new-leads.csv`, then **Insert new sheet(s)**, then **Import data**.
@@ -320,6 +369,7 @@ Then plan the same six steps: read it, rates by hand, model, mark it on later ca
 - [ ] Your `rates` table matches the one in lesson 2
 - [ ] You marked your model on leads it had never seen
 - [ ] You can explain leakage using contract_sent
+- [ ] You can explain the difference between predicting who will buy and choosing who to call first
 - [ ] Your call list stops when a reply time is missing
 - [ ] You wrote one honest sentence about where your model is wrong
 
