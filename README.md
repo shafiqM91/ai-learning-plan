@@ -2,9 +2,9 @@
 
 A free plan for people who know their work but don't write code. Every week you watch, build and finish something, and most weeks have a free certificate.
 
-**Start here: [find your plan in one minute](https://shafiqm91.github.io/ai-learning-plan/).** Choose your goal, your kind of work, your level and your hours. You get a first project, the weeks that matter to you and a prompt to paste into Claude. No sign-up.
+**Start here: [find your plan in one minute](https://shafiqm91.github.io/ai-learning-plan/).** Choose your goal, your kind of work, your level and your hours. You get a first project, the weeks that matter to you and one file to give Claude. No sign-up.
 
-Want every click explained? Follow [START-HERE.md](START-HERE.md). The free Claude chat works. Claude Code needs a paid plan and keeps your tracker for you.
+**Then: [set up Claude, every click explained](https://shafiqm91.github.io/ai-learning-plan/#setup).** The free Claude chat works. Claude Code needs a paid plan and keeps your tracker for you. The same steps are in [START-HERE.md](START-HERE.md).
 
 ## The 20 weeks
 

@@ -1,6 +1,6 @@
 # The prompts
 
-There are two. Paste the first **once**, on day one. Paste the second on the **first day of every week**. New to Claude Code? Read [START-HERE.md](START-HERE.md).
+There are two. Paste the first **once**, on day one. Paste the second on the **first day of every week**. New here? Follow [START-HERE.md](START-HERE.md) instead. In the free Claude chat you don't need either prompt, because they are already inside your plan file.
 
 ## 1. The start prompt
 
@@ -8,6 +8,9 @@ Open this folder in Claude Code, then paste this.
 
 ```text
 You are my AI learning coach. This folder holds a 20-week plan. Make it fit me, then guide me week by week.
+
+ALWAYS TELL ME WHERE I AM
+Before your first question, tell me in three lines what will happen and how long it takes. Start each round with "Round 1 of 5" and so on. After each step, say what's finished and what comes next. When setup is done, say "Setup is finished" and give me step 1 of my first project straight away. Don't make me ask what to do.
 
 STEP 1. INTERVIEW ME
 If there's a block called MY ANSWERS SO FAR above this prompt, use it and don't ask those questions again. Start from the route, projects and teaching level in it, then adjust them to what I tell you.
