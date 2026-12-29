@@ -14,18 +14,40 @@ No experience needed. Allow about 30 minutes for the first setup, plus time to a
 
 Both prompts are in [PROMPT.md](PROMPT.md).
 
+## First: get your prompt and the kit
+
+1. **Open the [plan page](https://shafiqm91.github.io/ai-learning-plan/)** and choose your answers. Then click **Show my plan**.
+
+   ![The plan page with five answers filled in and the Show my plan button marked](images/01-choose-your-answers.png)
+
+2. **Scroll down and click Copy my start prompt.** Your answers are already in it. Paste it into a note so you don't lose it.
+3. **Click Download the kit**, just below. It downloads a ZIP file.
+
+   ![The Copy my start prompt button and the Download the kit button, both marked](images/02-copy-prompt-and-kit.png)
+
+   The other button, **Copy the start prompt**, copies a blank version without your answers. It works too, but Claude will ask you everything again.
+
+4. **Unzip the kit.** Right-click the ZIP file, choose Extract or Unzip, and put the folder somewhere easy, such as Documents.
+5. **Open the folder.** You should see README in the list. If you see only one folder, open that one.
+
+   ![The unzipped kit folder, with the README file marked](images/04-right-folder.png)
+
+Now choose way 1 or way 2.
+
 ## Way 1: Claude Code (best, needs a paid Claude plan)
 
 You don't need to know code. Claude Code is the part of Claude that can open a folder on your computer and save your work there.
 
 1. **Get the app.** Download Claude for Mac or Windows from [claude.com/download](https://claude.com/download), install it and sign in.
-2. **Get the kit.** [Download the ZIP](https://github.com/shafiqM91/ai-learning-plan/archive/refs/heads/main.zip). Right-click it, choose Extract or Unzip, and put the folder somewhere easy, such as Documents.
-3. **Open the Code tab** in the Claude app. If it asks you to upgrade, your plan doesn't include it. Use way 2.
-4. **Choose the folder.** Near the message box, choose **Local**, then **Open folder**, and pick the folder you unzipped. It should be the one with README inside.
-5. **Choose Manual mode** near the message box. Claude will then ask before it changes anything.
-6. **Paste the start prompt** into the message box and press Enter.
-7. **Answer the questions.** First you choose your goal, level and sector from lists. Then it asks five short rounds about your work. Say "skip" to anything. If you used the plan finder on the web page, your choices are already in the prompt.
-8. **Check the result.** You should now have three new files: my-profile, my-projects and progress.
+
+   ![Claude's download page with the Download for Windows button marked](images/03-download-claude.png)
+
+2. **Open the Code tab** in the Claude app. If it asks you to upgrade, your plan doesn't include it. Use way 2.
+3. **Choose the folder.** Near the message box, choose **Local**, then **Open folder**, and pick the folder you unzipped. It should be the one with README inside.
+4. **Choose Manual mode** near the message box. Claude will then ask before it changes anything.
+5. **Paste the start prompt** into the message box and press Enter.
+6. **Answer the questions.** First you choose your goal, level and sector from lists. Then it asks five short rounds about your work. Say "skip" to anything. If you used the plan finder on the web page, your choices are already in the prompt.
+7. **Check the result.** You should now have three new files: my-profile, my-projects and progress.
 
 The buttons move sometimes. If yours look different, see [Claude's own guide](https://code.claude.com/docs/en/desktop-quickstart).
 
@@ -33,13 +55,15 @@ The buttons move sometimes. If yours look different, see [Claude's own guide](ht
 
 ## Way 2: the free Claude chat
 
-1. Go to [claude.ai](https://claude.ai) and make a free account.
-2. Download and unzip the kit, as in way 1.
-3. Create a **Project** and call it "My AI plan".
-4. Add these files to it: PROMPT, ROUTES, SETUP, PROMPTING, PROJECTS and CERTIFICATES.
-5. Start a chat inside that project, paste the start prompt and answer the questions.
-6. Copy your profile and project list into a document. Add them to the project too.
-7. Each week, add that week's file from the weeks folder, then paste the weekly prompt.
+1. Go to [claude.ai](https://claude.ai) and make a free account, or sign in.
+
+   ![Claude's sign-in page with the ways to continue marked](images/05-claude-sign-in.png)
+
+2. Create a **Project** and call it "My AI plan".
+3. Add these files to it: PROMPT, ROUTES, SETUP, PROMPTING, PROJECTS and CERTIFICATES.
+4. Start a chat inside that project, paste the start prompt and answer the questions.
+5. Copy your profile and project list into a document. Add them to the project too.
+6. Each week, add that week's file from the weeks folder, then paste the weekly prompt.
 
 The free chat can't save to your computer, so write down your hours and where you stopped.
 
